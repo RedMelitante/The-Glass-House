@@ -9,6 +9,10 @@
   rather than copied: titles, descriptions and noindex rules live in `src/lib/seo.ts` and are applied by
   `BaseLayout`; schema helpers are in `src/lib/site.ts`; its blog posts were merged into ours keeping the locally
   hosted images. The design's Service hero had an unclosed `<div>` (photo variant), fixed in `src/views/Service.astro`.
+- Held back for now (Dec 2026): the six repair & replacement service pages and the window glass replacement cost
+  post. Their content and the quote-form hero are in the code; `src/lib/heldBack.js` stops them being built and
+  drops every link to them. The post's Markdown is in `held-back/`. To publish: empty the lists in heldBack.js
+  and move the post back to `src/content/blog/`.
 - The site goes beyond the design in a few places (see the main README): Cotuit, Centerville, Plymouth and
   Portsmouth RI town pages; the town-page label shows each town's real state and region instead of the design's
   fixed "MA · Lower Cape"; per-town hero crop (Portsmouth).

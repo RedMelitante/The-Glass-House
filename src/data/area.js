@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Area.dc.html.
 export const areaDefaults = {"town":"chatham","mobile":false,"brand":"#1E5873"};
 
-export function areaData(props = {}, state = {}) {
+function areaDataAll(props = {}, state = {}) {
   const self = { props: { ...areaDefaults, ...props }, state, setState() {} };
   return function () {
     const st = this.state || {};
@@ -148,4 +150,10 @@ export function areaData(props = {}, state = {}) {
       nearby: c.near.map((k) => ({ name: TW[k].name, region: k === 'hyannis' ? 'Home base' : RG[TW[k].region].name, href: TW[k].file }))
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function areaData(props = {}, state = {}) {
+  const data = withoutHeldBack(areaDataAll(props, state));
+  return data;
 }

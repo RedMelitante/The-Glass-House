@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Footer.dc.html.
 export const footerDefaults = {"mobile":false};
 
-export function footerData(props = {}, state = {}) {
+function footerDataAll(props = {}, state = {}) {
   const self = { props: { ...footerDefaults, ...props }, state, setState() {} };
   return function () {
     const st = this.state || {};
@@ -17,4 +19,10 @@ export function footerData(props = {}, state = {}) {
       towns: [{ name: 'Hyannis', href: 'Area-Hyannis.dc.html' }, { name: 'Barnstable', href: 'Area-Barnstable.dc.html' }, { name: 'Boston', href: 'Area-Boston.dc.html' }, { name: 'Bourne', href: 'Area-Bourne.dc.html' }, { name: 'Brewster', href: 'Area-Brewster.dc.html' }, { name: 'Centerville', href: 'Area-Centerville.dc.html' }, { name: 'Chatham', href: 'Area.dc.html' }, { name: 'Cotuit', href: 'Area-Cotuit.dc.html' }, { name: 'Dennis', href: 'Area-Dennis.dc.html' }, { name: 'Eastham', href: 'Area-Eastham.dc.html' }, { name: 'Falmouth', href: 'Area-Falmouth.dc.html' }, { name: 'Harwich', href: 'Area-Harwich.dc.html' }, { name: 'Mashpee', href: 'Area-Mashpee.dc.html' }, { name: 'Orleans', href: 'Area-Orleans.dc.html' }, { name: 'Plymouth', href: 'Area-Plymouth.dc.html' }, { name: 'Portsmouth, RI', href: 'Area-Portsmouth.dc.html' }, { name: 'Providence, RI', href: 'Area-Providence.dc.html' }, { name: 'Provincetown', href: 'Area-Provincetown.dc.html' }, { name: 'Rhode Island', href: 'Area-RhodeIsland.dc.html' }, { name: 'Sandwich', href: 'Area-Sandwich.dc.html' }, { name: 'Truro', href: 'Area-Truro.dc.html' }, { name: 'Wellfleet', href: 'Area-Wellfleet.dc.html' }, { name: 'Yarmouth', href: 'Area-Yarmouth.dc.html' }]
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function footerData(props = {}, state = {}) {
+  const data = withoutHeldBack(footerDataAll(props, state));
+  return data;
 }

@@ -17,6 +17,7 @@ const { brand, filters, gallery, trusted, services, whys, towns, moreTowns, revi
 const chipBase = 'flex: none; height: 40px; padding: 0 16px; border-radius: 2px; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer';
 const chipOn = filters.find((f) => f.on)?.style;
 const chipOff = filters.find((f) => !f.on)?.style;
+import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
 ---
 <div class="dc-root" style="container-type: inline-size; background: #FFFFFF; color: #0F2433; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
@@ -140,6 +141,7 @@ const chipOff = filters.find((f) => !f.on)?.style;
     </div>
   </section>
 
+  {REPAIR_PAGES_LIVE ? (<Fragment>
   <!-- ===== REPAIR & REPLACEMENT GLASS ===== -->
   <section style="background: #F4F7F8; border-top: 1px solid #D6E0E4">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px)">
@@ -179,6 +181,9 @@ const chipOff = filters.find((f) => !f.on)?.style;
       </div>
     </div>
   </section>
+
+  
+  </Fragment>) : null}
 
   <!-- ===== CONSULTANT ===== -->
   <section>

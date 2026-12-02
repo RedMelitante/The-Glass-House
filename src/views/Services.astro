@@ -11,6 +11,7 @@ const { brand, count, tabs, services, steps } = servicesData(Astro.props);
 const tabBase = 'height: 44px; padding: 0 18px; border: 0; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer';
 const tabOn = tabs.find((t) => t.on)?.style;
 const tabOff = tabs.find((t) => !t.on)?.style;
+import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
 ---
 <div class="dc-root" style="container-type: inline-size; background: #FFFFFF; color: #0F2433; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
@@ -65,6 +66,7 @@ const tabOff = tabs.find((t) => !t.on)?.style;
     </div>
   </section>
 
+  {REPAIR_PAGES_LIVE ? (<Fragment>
   <!-- ===== REPAIR & REPLACEMENT GLASS ===== -->
   <section style="background: #FFFFFF; border-top: 1px solid #D6E0E4">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px)">
@@ -104,6 +106,9 @@ const tabOff = tabs.find((t) => !t.on)?.style;
       </div>
     </div>
   </section>
+
+  
+  </Fragment>) : null}
 
   <!-- TRADE -->
   <section style="background: #E4EEF0">
@@ -161,7 +166,9 @@ const tabOff = tabs.find((t) => !t.on)?.style;
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-front-entrance/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Front entrances<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-wall-partitions/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Wall partitions<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-windows/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Window replacement<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
-          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/sliding-glass-door-repair/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Sliding glass doors<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          {REPAIR_PAGES_LIVE ? (
+            <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/sliding-glass-door-repair/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Sliding glass doors<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          ) : null}
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-wine-cellar/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Wine cellars<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-countertops/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Glass countertops<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
           <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/canopies-skylights/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Canopies &amp; skylights<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>

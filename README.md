@@ -39,8 +39,8 @@ All old WordPress URLs are preserved (slugs taken from the live site's sitemap):
 - Main pages: `/`, `/glass-services/`, `/custom-glass-products/`, `/product-quote/`, `/glassworks-areas-we-serve/`,
   `/project-gallery/`, `/about-us-glass-installation/`, `/contact/`, `/faq/`, `/cost-guide/`, `/get-free-estimate/`,
   `/privacy-policy/`, `/terms-and-conditions/`, `/thank-you/`, `404`
-- 18 services — `src/pages/glass-services/[slug].astro` (`SERVICE_SLUGS`), incl. six repair & replacement pages
-  with a quote form in the hero
+- 12 services — `src/pages/glass-services/[slug].astro` (`SERVICE_SLUGS`). Six more repair & replacement pages
+  (with a quote form in the hero) are built in but held back until `src/lib/heldBack.js` is emptied
 - 10 products — `src/pages/custom-glass-products/[slug].astro` (`PRODUCT_SLUGS`)
 - 19 areas — `src/pages/glassworks-areas-we-serve/[slug].astro` (`AREA_SLUGS`)
 - Blog — `/blog/` (+ `/blog/page/N/`), category archives at `/category/<slug>/`, posts at `/<post-slug>/`

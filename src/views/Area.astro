@@ -5,6 +5,7 @@ import { link } from '../lib/routes';
 import { areaData } from '../data/area.js';
 
 const { hasRepairs, brand, services, townState, h1A, h1B, hasFeature, fEy, fH, fParas, fPhotos, fLinks, hasArticle, article, hasFaq, faqH, faqs, mapSrc, town, hero, lede, consult, introH, intro, drive, local, statNum, statLabel, villages, regionName, regionThe, projects, reviews, nearby, heroPos } = areaData(Astro.props);
+import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
 ---
 <div class="dc-root" style="container-type: inline-size; background: #FFFFFF; color: #0F2433; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
@@ -119,7 +120,7 @@ const { hasRepairs, brand, services, townState, h1A, h1B, hasFeature, fEy, fH, f
   </section>
   </Fragment>) : null}
 
-  {hasRepairs ? (<Fragment>
+  {hasRepairs && REPAIR_PAGES_LIVE ? (<Fragment>
   <!-- ===== REPAIR & REPLACEMENT GLASS ===== -->
   <section style="background: #FFFFFF; border-top: 1px solid #D6E0E4">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px)">

@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Header.dc.html.
 export const headerDefaults = {"mobile":false,"open":"services","brand":"#1E5873"};
 
-export function headerData(props = {}, state = {}) {
+function headerDataAll(props = {}, state = {}) {
   const self = { props: { ...headerDefaults, ...props }, state, setState() {} };
   return function () {
     const brand = this.props.brand ?? '#1E5873';
@@ -51,4 +53,10 @@ export function headerData(props = {}, state = {}) {
       products: [{ name: 'Custom Glass Mirrors', href: 'Product.dc.html', img: '/images/wall-to-wall-vanity-mirror-2.webp' }, { name: 'Custom Glass Shelves', href: 'Product-Shelves.dc.html', img: '/images/home-bars.webp' }, { name: 'Custom Glass Railings', href: 'Product-Railings.dc.html', img: '/images/frameless-glass-stair-railing.webp' }, { name: 'Custom Glass Windows', href: 'Product-Windows.dc.html', img: '/images/glass-repair-in-providence-ri.webp' }, { name: 'Custom Glass Storefronts', href: 'Product-Storefronts.dc.html', img: '/images/providence-area-hero.webp' }, { name: 'Custom Glass Wine Cellars', href: 'Product-WineCellars.dc.html', img: '/images/glass-wine-walls.webp' }, { name: 'Custom Glass Countertops', href: 'Product-Countertops.dc.html', img: '/images/glass-tabletop-on-kitchen-island.webp' }, { name: 'Fireplace Screens', href: 'Product-Fireplace.dc.html', img: '/images/sandwich-area-hero.webp' }, { name: 'Shower Enclosures', href: 'Product-Shower.dc.html', img: '/images/frameless-hinged.webp' }, { name: 'Canopies & Skylights', href: 'Product-Canopies.dc.html', img: '/images/falmouth-area-hero.webp' }]
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function headerData(props = {}, state = {}) {
+  const data = withoutHeldBack(headerDataAll(props, state));
+  return data;
 }

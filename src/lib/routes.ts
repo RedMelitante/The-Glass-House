@@ -1,3 +1,5 @@
+import { HELD_BACK_SERVICES } from './heldBack.js';
+
 // Route table. Maps the design file names used in the page data (e.g. "Service-Mirrors.dc.html")
 // to the live URLs, which keep the old WordPress slugs so existing links and rankings carry over.
 
@@ -84,7 +86,7 @@ export function link(href: string | undefined | null): string {
 }
 
 /** Service key (data object `S` in the design) -> URL slug under /glass-services/. */
-export const SERVICE_SLUGS: Record<string, string> = {
+export const ALL_SERVICE_SLUGS: Record<string, string> = {
   shower: 'shower-enclosures',
   mirrors: 'custom-mirrors',
   railings: 'glass-railings',
@@ -105,6 +107,11 @@ export const SERVICE_SLUGS: Record<string, string> = {
   stormdoor: 'storm-door-glass-replacement',
   tabletops: 'glass-table-tops',
 };
+
+/** Published service pages: everything except the held-back ones (src/lib/heldBack.js). */
+export const SERVICE_SLUGS: Record<string, string> = Object.fromEntries(
+  Object.entries(ALL_SERVICE_SLUGS).filter(([key]) => !HELD_BACK_SERVICES.includes(key)),
+);
 
 /** Product key (data object `P`) -> URL slug under /custom-glass-products/ (matches the old site). */
 export const PRODUCT_SLUGS: Record<string, string> = {

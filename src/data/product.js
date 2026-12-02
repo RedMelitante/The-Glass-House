@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Product.dc.html.
 export const productDefaults = {"product":"mirrors","mobile":false,"brand":"#1E5873"};
 
-export function productData(props = {}, state = {}) {
+function productDataAll(props = {}, state = {}) {
   const self = { props: { ...productDefaults, ...props }, state, setState() {} };
   return function () {
     const st = this.state || {};
@@ -270,4 +272,10 @@ export function productData(props = {}, state = {}) {
       ctaH: c.ctaH, ctaP: c.ctaP
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function productData(props = {}, state = {}) {
+  const data = withoutHeldBack(productDataAll(props, state));
+  return data;
 }

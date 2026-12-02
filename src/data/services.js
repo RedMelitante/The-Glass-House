@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Services.dc.html.
 export const servicesDefaults = {"mobile":false,"brand":"#1E5873"};
 
-export function servicesData(props = {}, state = {}) {
+function servicesDataAll(props = {}, state = {}) {
   const self = { props: { ...servicesDefaults, ...props }, state, setState() {} };
   return function () {
     const st = this.state || {};
@@ -47,4 +49,10 @@ export function servicesData(props = {}, state = {}) {
       ]
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function servicesData(props = {}, state = {}) {
+  const data = withoutHeldBack(servicesDataAll(props, state));
+  return { ...data, count: data.services.length };
 }
