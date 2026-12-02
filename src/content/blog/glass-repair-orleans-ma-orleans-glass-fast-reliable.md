@@ -1,6 +1,6 @@
 ---
 title: "Glass Repair in Orleans, MA: Fast & Reliable Solutions"
-description: "Need glass repair in Orleans, MA? We fix broken windows, doors, mirrors and shower glass fast, with local service from Hyannis. Call for a free quote."
+description: "Custom glass in Orleans, MA: shower doors, mirrors, railings and glass shelves, made and installed by our Hyannis team. Request a free estimate."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Custom Glass Installation"]

@@ -11,7 +11,7 @@ const { brand, count, tabs, services, steps } = servicesData(Astro.props);
 const tabBase = 'height: 44px; padding: 0 18px; border: 0; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer';
 const tabOn = tabs.find((t) => t.on)?.style;
 const tabOff = tabs.find((t) => !t.on)?.style;
-import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
+import { REPAIR_PAGES_LIVE, MADE_TO_MEASURE_LIVE } from '../lib/heldBack.js';
 ---
 <div class="dc-root" style="container-type: inline-size; background: #FFFFFF; color: #0F2433; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
@@ -66,10 +66,11 @@ import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
     </div>
   </section>
 
-  {REPAIR_PAGES_LIVE ? (<Fragment>
+  {REPAIR_PAGES_LIVE || MADE_TO_MEASURE_LIVE ? (<Fragment>
   <!-- ===== REPAIR & REPLACEMENT GLASS ===== -->
   <section style="background: #FFFFFF; border-top: 1px solid #D6E0E4">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px)">
+      {REPAIR_PAGES_LIVE ? (<Fragment>
       <div style="display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: flex-end; justify-content: space-between; margin-bottom: clamp(24px, 3cqi, 36px)">
         <div style="flex: 1 1 520px; min-width: 0">
           <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Repair &amp; replacement</div>
@@ -104,6 +105,21 @@ import { REPAIR_PAGES_LIVE } from '../lib/heldBack.js';
           <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Table tops &amp; cut glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Glass tops and mirrors cut to size in Hyannis.</span></span>
         </a>
       </div>
+      </Fragment>) : null}
+      {MADE_TO_MEASURE_LIVE ? (<Fragment>
+      <div style={`margin-top: ${REPAIR_PAGES_LIVE ? 'clamp(36px, 4cqi, 56px)' : '0'}; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Made to measure</div>
+      <h3 style="margin: 12px 0 clamp(18px, 2cqi, 26px); font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(26px, 2.6cqi, 34px); line-height: 1.2">Half-wall showers and glass cut to size</h3>
+      <div style={`display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--repMin), 1fr)); gap: clamp(12px, 2cqi, 20px)`}>
+        <a href="/glass-services/half-wall-shower-glass/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/90-shower-over-a-marble-knee-wall.webp" alt="Half-wall shower glass" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Half-wall shower glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Glass panels and doors on tiled knee walls.</span></span>
+        </a>
+        <a href="/glass-services/custom-cut-glass/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/wall-to-wall-vanity-mirror.webp" alt="Custom-cut glass and mirrors" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Custom-cut glass &amp; mirrors</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Mirrors, shelves and glass cut to size in Hyannis.</span></span>
+        </a>
+      </div>
+      </Fragment>) : null}
     </div>
   </section>
 
