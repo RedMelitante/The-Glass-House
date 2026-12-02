@@ -1,6 +1,6 @@
 ---
 title: "Semi-Frameless vs. Framed Shower Doors: Which Fits Your Cape Cod Bathroom?"
-description: "Semi-frameless and framed shower doors both have a place — here's the real difference in glass thickness, hardware load, maintenance, and price, plus which fits your specific bathroom."
+description: "Semi-frameless vs framed shower doors: compare cost, look, cleaning and durability to choose the best fit for your Cape Cod bathroom remodel."
 pubDate: 2026-08-14
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-08-636004108_122167685912925509_565406051750395167
 originalUrl: "https://www.theghglass.com/semi-frameless-vs-framed-shower-doors-which-fits-your-cape-cod-bathroom/"
 slug: "semi-frameless-vs-framed-shower-doors-which-fits-your-cape-cod-bathroom"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Frameless glass gets most of the attention in bathroom design content it's the photogenic option, the one that shows up in every "luxury bathroom" gallery. But it's not the decision most homeowners are actually weighing. For a guest bath, a budget-conscious primary suite, or an older Cape Cod home with walls that have settled over decades, the real question is a quieter one: semi-frameless or fully framed?

@@ -21,12 +21,15 @@ const FORM_TITLES = {
   'quick-estimate': 'Free estimate request (home page)',
   'service-estimate': 'Free estimate request (service page)',
   'product-quote': 'Product quote request',
+  'repair-quote': 'Repair & replacement quote request',
   contact: 'Contact message',
   newsletter: 'Newsletter sign-up',
 };
 
 const LABELS = {
   name: 'Name',
+  service: 'Service page',
+  need: 'What needs fixing',
   phone: 'Phone',
   email: 'Email',
   town: 'Town',

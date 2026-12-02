@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-03-Cape-Cod-Massachusetts.webp"
 originalUrl: "https://www.theghglass.com/transforming-cape-cod-why-the-glass-house-is-the-regions-trusted-choice-for-custom-glass-and-mirrors/"
 slug: "transforming-cape-cod-why-the-glass-house-is-the-regions-trusted-choice-for-custom-glass-and-mirrors"
 readingTime: 3
+cta:
+  service: "custom mirror service"
+  url: "/glass-services/custom-mirrors/"
+  title: "Thinking about a custom mirror?"
+  text: "Tell us the wall and the look you want. We measure, cut and install mirrors to fit, and the estimate is free."
 ---
 
 For over **30 years**, the architectural landscape of Cape Cod has been defined by its unique blend of coastal charm and modern sophistication. At the heart of many of these stunning transformations is **[The Glass House](/)**, a premier glass installation company dedicated to precision, safety, and design-driven craftsmanship.

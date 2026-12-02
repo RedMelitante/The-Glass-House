@@ -1,6 +1,6 @@
 ---
 title: "Window Installation in Cape Cod: Energy-Efficient Glass Options"
-description: "Discover the best energy-efficient glass options for window installation in Cape Cod. Learn how proper installation and expert service from The Glass House can improve comfort, reduce energy bills, and protect your home from coastal weather."
+description: "Planning window installation on Cape Cod? Compare energy-efficient glass options, Low-E coatings and costs for coastal homes. Free in-home estimates."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Glass Windows"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-7e7f2dbc-2768-473b-bb0f-2e68e597c354.webp"
 originalUrl: "https://www.theghglass.com/window-installation-cape-cod-energy-efficient-glass-options/"
 slug: "window-installation-cape-cod-energy-efficient-glass-options"
 readingTime: 8
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 ### **Key Points**

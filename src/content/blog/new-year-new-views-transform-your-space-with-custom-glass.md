@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-rsw_1280-5.webp"
 originalUrl: "https://www.theghglass.com/new-year-new-views-transform-your-space-with-custom-glass/"
 slug: "new-year-new-views-transform-your-space-with-custom-glass"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

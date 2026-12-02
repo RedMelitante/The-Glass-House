@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-custom-shower-enclosure-Dennis-MA.webp"
 originalUrl: "https://www.theghglass.com/wet-room-vs-traditional-shower-which-fits-your-bathroom/"
 slug: "wet-room-vs-traditional-shower-which-fits-your-bathroom"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Neither configuration is objectively better a wet room and a traditional curbed shower solve different problems. This framework walks through the factors that actually determine which one fits your bathroom, your budget, and your future in the home.

@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-Wine-Cellar-Cape-Cod-MA.webp"
 originalUrl: "https://www.theghglass.com/glass-wine-cellar-cost/"
 slug: "glass-wine-cellar-cost"
 readingTime: 3
+cta:
+  service: "wine cellar glass service"
+  url: "/glass-services/glass-wine-cellar/"
+  title: "Showing off a collection?"
+  text: "We design and install glass wine cellar walls and doors with your builder. Get a free consultation."
 ---
 
 There's something about a glass wine cellar that just feels special. Instead of hiding your collection in a closet or basement corner, you're showcasing it — like a piece of functional art in your home.

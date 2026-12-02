@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-rsw_1280-13.webp"
 originalUrl: "https://www.theghglass.com/types-of-custom-glass-and-their-uses/"
 slug: "types-of-custom-glass-and-their-uses"
 readingTime: 6
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

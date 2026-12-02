@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-tub-enclosure-Hyannis-Cape-Cod.webp"
 originalUrl: "https://www.theghglass.com/what-does-a-wet-room-add-to-a-remodel-budget/"
 slug: "what-does-a-wet-room-add-to-a-remodel-budget"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 A curbless wet room typically adds $2,000 to $5,000 over a comparable curbed shower enclosure driven by four specific line items, not a single blanket "wet room upcharge." Here's exactly where that money goes.

@@ -179,6 +179,18 @@ body{margin:0}
     </div>
   </section>
 
+  <!-- ===== INSTALLATION (link to service page) ===== -->
+  <section style="background: #E4EEF0; border-top: 1px solid #D6E0E4">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(40px, 5cqi, 64px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 20px 56px; align-items: center; justify-content: space-between">
+      <div style="flex: 1 1 520px; min-width: 0; max-width: 780px">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: {{brand}}">Installation</div>
+        <h2 style="margin: 12px 0 10px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(28px, 3cqi, 38px); line-height: 1.15">{{svcLead}}</h2>
+        <p style="margin: 0; font-size: 17px; color: #26394A">{{svcText}}</p>
+      </div>
+      <a href="{{svcHref}}" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 24px; background: #0F2433; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; border-radius: 2px">{{svcAnchor}} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </section>
+
   <!-- ===== RELATED PRODUCTS ===== -->
   <section style="border-top: 1px solid #D6E0E4">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 9cqi, 120px) clamp(20px, 4cqi, 48px)">
@@ -222,7 +234,7 @@ body{margin:0}
   </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"product":{"editor":"enum","default":"mirrors","options":["mirrors","shelves","railings","windows","storefronts","winecellars","countertops","fireplace","shower","canopies"]},"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":7400}}'>
+<script type="text/x-dc" data-dc-script data-props='{"product":{"editor":"enum","default":"mirrors","options":["mirrors","shelves","railings","windows","storefronts","winecellars","countertops","fireplace","shower","canopies"]},"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":7720}}'>
 class Component extends DCLogic {
   renderVals() {
     const st = this.state || {};
@@ -232,7 +244,7 @@ class Component extends DCLogic {
       this._setRoot = (el) => {
         if (!el || this._ro || typeof ResizeObserver === 'undefined') return;
         this._ro = new ResizeObserver((es) => {
-          const n = es0.contentRect.width < 760;
+          const n = es[0].contentRect.width < 760;
           if (n !== !!(this.state || {}).narrow) this.setState({ narrow: n });
         });
         this._ro.observe(el);
@@ -461,6 +473,7 @@ class Component extends DCLogic {
         related: ['storefronts', 'windows', 'railings'], ctaH: 'Want shelter and light?', ctaP: 'Send a photo of the entry. We’ll visit and quote, free.'
       }
     };
+    const SL = {"mirrors": {"lead": "Rather we hang it?", "text": "Large mirrors need the right anchors and a level wall. Our team measures, delivers and mounts them for you, with clean edges around outlets and fixtures.", "anchor": "Custom mirror installation on Cape Cod", "href": "Service-Mirrors.dc.html"}, "shelves": {"lead": "Want the shelves fitted for you?", "text": "We can measure the niche, bar or cabinet, cut the glass and set the brackets or clips so every shelf sits level.", "anchor": "Glass shelf installation on Cape Cod", "href": "Service-Shelves.dc.html"}, "railings": {"lead": "Need the posts and mounting too?", "text": "Railings have to meet code for height and load. Our installers handle the base shoe, posts or standoffs and the structural blocking behind them.", "anchor": "Glass railing installation on Cape Cod", "href": "Service-Railings.dc.html"}, "windows": {"lead": "Not comfortable pulling the old glass?", "text": "We remove the failed unit, set the new insulated glass, reseal the stops and take the old glass away.", "anchor": "Window replacement and installation on Cape Cod", "href": "Service-Windows.dc.html"}, "storefronts": {"lead": "Need it installed during business hours?", "text": "Our crew replaces storefront glass and framing on a schedule that keeps your doors open to customers.", "anchor": "Storefront glass installation on Cape Cod", "href": "Service-Storefronts.dc.html"}, "winecellars": {"lead": "Building the cellar from scratch?", "text": "We design the glass walls and door with your builder, then install and seal them so the room holds its temperature.", "anchor": "Glass wine cellar installation on Cape Cod", "href": "Service-WineCellars.dc.html"}, "countertops": {"lead": "Heavy top, tricky space?", "text": "Thick glass is heavy and unforgiving. We deliver, set and level counters and island tops, and handle cut-outs for sinks and cooktops.", "anchor": "Glass countertop installation on Cape Cod", "href": "Service-Countertops.dc.html"}, "fireplace": {"lead": "Unsure how the screen mounts?", "text": "We measure the firebox, choose heat-rated glass and fit the frame or hinged doors so the screen sits flush.", "anchor": "Fireplace screen installation on Cape Cod", "href": "Service-Fireplace.dc.html"}, "shower": {"lead": "Prefer a finished shower to a box of glass?", "text": "Our installers set the hinges into blocking, seal the panels and adjust the door so it swings and closes cleanly.", "anchor": "Shower enclosure installation on Cape Cod", "href": "Service.dc.html"}, "canopies": {"lead": "Overhead glass is a job for pros.", "text": "We check the wall, size the brackets for snow load and install laminated panels with flashing your builder can tie into.", "anchor": "Glass canopy and skylight installation on Cape Cod", "href": "Service-Canopies.dc.html"}};
     const key = P[this.props.product] ? this.props.product : 'mirrors';
     const c = P[key];
     const shots = c.shots.map((x) => ({ label: x[0], img: B + x[1], tone: '#C9D9DE' }));
@@ -497,6 +510,7 @@ class Component extends DCLogic {
         toggle: () => this.setState({ faq: openFaq === i ? -1 : i })
       })),
       related: c.related.map((k) => ({ name: REL[k].name, text: REL[k].text, img: B + REL[k].img, href: REL[k].href, tone: '#C9D9DE' })),
+      svcLead: SL[key].lead, svcText: SL[key].text, svcAnchor: SL[key].anchor, svcHref: SL[key].href,
       ctaH: c.ctaH, ctaP: c.ctaP
     };
   }

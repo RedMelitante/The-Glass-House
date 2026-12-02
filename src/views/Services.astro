@@ -24,7 +24,7 @@ const tabOff = tabs.find((t) => !t.on)?.style;
       <nav aria-label="Breadcrumb" style="font-size: 13px; color: #4A5C67; margin-bottom: clamp(24px, 4cqi, 48px)"><a href="/" style="color: #4A5C67">Home</a><span style="margin: 0 8px">/</span><span aria-current="page" style="color: #0F2433; font-weight: 500">Glass services</span></nav>
       <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between">
         <div style="flex: 1 1 600px; min-width: 0">
-          <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Glass services · 12 specialties</div>
+          <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Glass services · 13 specialties</div>
           <h1 style="margin: 14px 0 16px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(40px, 5.4cqi, 72px); line-height: 1.04; letter-spacing: -0.02em">Custom glass, designed &amp; installed on the Cape</h1>
           <p style="margin: 0; font-size: 18px; color: #26394A; max-width: 620px">One local team for design, measuring, fabrication and installation, for homes, builders and businesses across Cape Cod, Southeastern MA and Rhode Island.</p>
         </div>
@@ -65,6 +65,46 @@ const tabOff = tabs.find((t) => !t.on)?.style;
     </div>
   </section>
 
+  <!-- ===== REPAIR & REPLACEMENT GLASS ===== -->
+  <section style="background: #FFFFFF; border-top: 1px solid #D6E0E4">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px)">
+      <div style="display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: flex-end; justify-content: space-between; margin-bottom: clamp(24px, 3cqi, 36px)">
+        <div style="flex: 1 1 520px; min-width: 0">
+          <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Repair &amp; replacement</div>
+          <h2 style="margin: 14px 0 10px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6cqi, 48px); line-height: 1.15; letter-spacing: -0.01em">Glass repair and replacement</h2>
+          <p style="margin: 0; font-size: 17px; color: #26394A; max-width: 680px">Not every job is a new installation. These services fix and replace the glass you already have.</p>
+        </div>
+        <a href="tel:+15086852770" style="display: inline-flex; align-items: center; height: 48px; padding: 0 20px; border: 1px solid #0F2433; color: #0F2433; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">Broken glass? (508) 685-2770</a>
+      </div>
+      <div style={`display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--repMin), 1fr)); gap: clamp(12px, 2cqi, 20px)`}>
+        <a href="/glass-services/glass-window-repair/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/office-window-glass-replacement.webp" alt="Glass &amp; window repair" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Glass &amp; window repair</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Broken, cracked and fogged glass replaced fast.</span></span>
+        </a>
+        <a href="/glass-services/sliding-glass-door-repair/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/sliding-door-glass.webp" alt="Sliding door repair" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Sliding door repair</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Patio door glass, rollers and full replacement.</span></span>
+        </a>
+        <a href="/glass-services/foggy-window-repair/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/foggy-broken-glass.webp" alt="Foggy window repair" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Foggy window repair</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">New insulated glass in your existing frames.</span></span>
+        </a>
+        <a href="/glass-services/shower-door-repair/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/frosted-glass-shower-door-chrome-hardware.webp" alt="Shower door repair" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Shower door repair</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Hinges, seals, alignment and new shower glass.</span></span>
+        </a>
+        <a href="/glass-services/storm-door-glass-replacement/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/aluminum-entrance-doors-transoms.webp" alt="Storm door glass" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Storm door glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Tempered replacement glass for storm doors.</span></span>
+        </a>
+        <a href="/glass-services/glass-table-tops/" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/glass-tabletop-over-a-compass-rose-table.webp" alt="Table tops &amp; cut glass" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB" loading="lazy" decoding="async" />
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Table tops &amp; cut glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Glass tops and mirrors cut to size in Hyannis.</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- TRADE -->
   <section style="background: #E4EEF0">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8cqi, 104px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: center">
@@ -98,6 +138,48 @@ const tabOff = tabs.find((t) => !t.on)?.style;
     </div>
   </section>
 
+  <!-- ABOUT / SEO COPY -->
+  <section style="background: #FFFFFF; border-top: 1px solid #D6E0E4">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8cqi, 104px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-start">
+      <div style="flex: 1.6 1 560px; min-width: 0; max-width: 760px">
+        <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>About our glass services</div>
+        <h2 style="margin: 14px 0 24px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6cqi, 48px); line-height: 1.15; letter-spacing: -0.01em">Glass services from one Hyannis team, start to finish</h2>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">The Glass House is a family-owned glass company based at 270 Communication Way in Hyannis, and we have been fitting glass on Cape Cod for more than 30 years. Every service on this page is handled by the same local team, from the first site visit and measurements to fabrication and installation. You get one point of contact, one schedule and one company responsible for the finished result.</p>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">For homeowners, most projects start in the bathroom: frameless and sliding <a href="/glass-services/shower-enclosures/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>shower enclosures</a>, <a href="/glass-services/custom-mirrors/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>custom mirrors</a> for vanities and home gyms, and <a href="/glass-services/glass-shelves/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>glass shelves</a> for niches and bars. Around the house we install <a href="/glass-services/glass-railings/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>glass railings</a> for stairs, decks and pools, replacement <a href="/glass-services/glass-windows/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>glass windows</a>, <a href="/glass-services/canopies-skylights/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>canopies and skylights</a>, <a href="/glass-services/fireplace-screens/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>fireplace screens</a> and <a href="/glass-services/glass-countertops/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>glass countertops</a> and tabletops. Collectors come to us for <a href="/glass-services/glass-wine-cellar/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>wine cellar</a> walls and doors that keep every bottle on show.</p>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">For businesses, we design and install <a href="/glass-services/glass-storefront/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>glass storefronts</a>, all-glass <a href="/glass-services/glass-front-entrance/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>front entrances</a> and interior <a href="/glass-services/glass-wall-partitions/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>wall partitions</a> for offices, gyms, restaurants and shops. Builders and architects send us drawings for a written bid, and we schedule measuring and installation around the other trades on site.</p>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">We work in every town on Cape Cod, from <a href="/glassworks-areas-we-serve/bourne-door-installation/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>Bourne</a> and <a href="/glassworks-areas-we-serve/falmouth-commercial-glass-repairs/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>Falmouth</a> to <a href="/glassworks-areas-we-serve/chatham-glass-and-mirror-installation/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>Chatham</a> and <a href="/glassworks-areas-we-serve/provincetown-glass-repair-service/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>Provincetown</a>, as well as Southeastern Massachusetts and <a href="/glassworks-areas-we-serve/rhode-island-mirror-replacement/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>Rhode Island</a>. See the full list of towns on our <a href="/glassworks-areas-we-serve/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>areas we serve</a> page. If you would rather buy glass cut to size, our <a href="/custom-glass-products/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>custom glass products</a> are made in the same Hyannis shop.</p>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">Glass is made to measure, so the details matter. We use tempered safety glass wherever code requires it, offer low-iron glass for a clearer look, and fit hardware in finishes such as matte black, brushed nickel, chrome and brass. Because the people who measure your job are the same team who install it, nothing gets lost in a hand-off, and if anything needs adjusting afterwards, we come back and sort it out.</p>
+        <p style="margin: 0 0 18px; font-size: 17px; color: #26394A">Every estimate is free. Tell us what you are planning with the <a href="/get-free-estimate/" style={`color: ${brand}; text-decoration: underline; text-underline-offset: 3px`}>free estimate form</a> or call (508) 685-2770, and we will arrange a visit to measure and talk through glass types, hardware finishes and cost.</p>
+      </div>
+      <div style="flex: 1 1 300px; min-width: 0">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #4A5C67; margin: 0 0 4px">All glass services</div>
+        <ul style="list-style: none; margin: 0 0 32px; padding: 0; border-top: 1px solid #0F2433">
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/shower-enclosures/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Shower enclosures<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/custom-mirrors/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Custom mirrors<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-railings/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Glass railings<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-storefront/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Glass storefronts<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-front-entrance/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Front entrances<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-wall-partitions/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Wall partitions<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-windows/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Window replacement<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/sliding-glass-door-repair/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Sliding glass doors<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-wine-cellar/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Wine cellars<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-countertops/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Glass countertops<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/canopies-skylights/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Canopies &amp; skylights<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/glass-shelves/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Glass shelves<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glass-services/fireplace-screens/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Fireplace screens<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+        </ul>
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #4A5C67; margin: 0 0 4px">Popular service areas</div>
+        <ul style="list-style: none; margin: 0 0 32px; padding: 0; border-top: 1px solid #0F2433">
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glassworks-areas-we-serve/hyannis/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Hyannis<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glassworks-areas-we-serve/chatham-glass-and-mirror-installation/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Chatham<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glassworks-areas-we-serve/falmouth-commercial-glass-repairs/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Falmouth<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glassworks-areas-we-serve/orleans-glass-door-installation/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Orleans<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+          <li style="border-bottom: 1px solid #D6E0E4"><a href="/glassworks-areas-we-serve/providence-glass-repair/" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 500">Providence<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <CtaBand heading="Not sure which service you need?" sub="Book a free design consultation. We’ll visit, measure and recommend the right glass." />
   <Footer />
 
@@ -113,11 +195,13 @@ const tabOff = tabs.find((t) => !t.on)?.style;
   .dc-root {
     --cardMin: 260px;
     --photoH: 170px;
+    --repMin: 180px;
   }
   @media (max-width: 759.98px) {
     .dc-root {
       --cardMin: 150px;
       --photoH: 110px;
+      --repMin: 150px;
     }
   }
 </style>

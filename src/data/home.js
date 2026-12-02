@@ -25,6 +25,7 @@ export function homeData(props = {}, state = {}) {
     let gallery = cat === 'All' ? allGallery : allGallery.filter((g) => g.cat === cat);
     if (m && cat === 'All') gallery = gallery.slice(0, 4);
     return {
+      repMin: (this.props.mobile || (this.state || {}).narrow) ? '150px' : '180px',
       brand: brand,
       m: m,
       d: !m,

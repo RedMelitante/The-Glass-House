@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-modern-home-kitchen-through-glass-doors-2025-04
 originalUrl: "https://www.theghglass.com/glass-doors-the-ultimate-upgrade-for-a-modern-front-entrance/"
 slug: "glass-doors-the-ultimate-upgrade-for-a-modern-front-entrance"
 readingTime: 4
+cta:
+  service: "front entrance service"
+  url: "/glass-services/glass-front-entrance/"
+  title: "Planning a new glass entrance?"
+  text: "We design and install all-glass entrance doors and hardware for homes and businesses. Estimates are free."
 ---
 
 ### Latest Post

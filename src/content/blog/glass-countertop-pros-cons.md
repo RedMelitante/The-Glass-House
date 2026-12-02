@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-Glass-Counter-Top-12.webp"
 originalUrl: "https://www.theghglass.com/glass-countertop-pros-cons/"
 slug: "glass-countertop-pros-cons"
 readingTime: 3
+cta:
+  service: "glass countertop service"
+  url: "/glass-services/glass-countertops/"
+  title: "Considering a glass countertop?"
+  text: "See samples at our Hyannis shop, then we measure, fabricate and install your top. Estimates are free."
 ---
 
 **Key Points:**

@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-461741974_907921077873402_57825639231345236_n.w
 originalUrl: "https://www.theghglass.com/glass-storefronts-modern-inviting-retail-spaces/"
 slug: "glass-storefronts-modern-inviting-retail-spaces"
 readingTime: 4
+cta:
+  service: "storefront glass service"
+  url: "/glass-services/glass-storefront/"
+  title: "Updating your storefront?"
+  text: "We install and replace storefront glass and framing for Cape businesses, scheduled around your hours."
 ---
 
 ### Latest Post

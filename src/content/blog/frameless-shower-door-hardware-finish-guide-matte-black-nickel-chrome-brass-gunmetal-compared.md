@@ -1,6 +1,6 @@
 ---
 title: "Frameless Shower Door Hardware Finish Guide: Matte Black, Nickel, Chrome, Brass & Gunmetal Compared"
-description: "Comparing matte black, brushed nickel, chrome, satin brass, and gunmetal for frameless shower door hardware — maintenance reality, fingerprint visibility, and how each pairs with plumbing fixtures."
+description: "Matte black, brushed nickel, chrome, brass or gunmetal? Compare frameless shower door hardware finishes for looks, durability and everyday care."
 pubDate: 2026-07-31
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: ""
 originalUrl: "https://www.theghglass.com/frameless-shower-door-hardware-finish-guide-matte-black-nickel-chrome-brass-gunmetal-compared/"
 slug: "frameless-shower-door-hardware-finish-guide-matte-black-nickel-chrome-brass-gunmetal-compared"
 readingTime: 6
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Choosing a hardware finish for a [frameless shower enclosure](/how-frameless-shower-enclosures-can-boost-your-homes-value/) is a bigger decision than it looks like on a spec sheet. There's no surrounding channel or frame to soften the choice every hinge, clamp, and handle sits directly against glass and tile, fully visible from every angle of the room. Get the finish right and it reads as intentional architecture. Get it wrong — or mix it inconsistently with your plumbing fixtures and it reads as an afterthought, no matter how good the glass and tile are.

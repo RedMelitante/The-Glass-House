@@ -14,12 +14,14 @@ interface Props {
 
 const { post, html, headings, related } = Astro.props;
 const { brand } = blogData();
-const { title, pubDate, author, categories } = post.data;
+const { title, pubDate, author, categories, cta } = post.data;
 const cat = primaryCategory(post);
 const eyebrow = [cat, ...categories.filter((c) => c !== cat)].slice(0, 2).join(' · ');
 const hero = postImage(post);
 const url = new URL(postUrl(post), Astro.site).href;
 const shower = categories.includes('Shower Enclosure');
+// End-of-post call to action (frontmatter `cta`): label, heading, text and the matching service page.
+const ctaLabel = cta ? cta.service.charAt(0).toUpperCase() + cta.service.slice(1) : '';
 
 // Table of contents from the article's H2s; the first entry starts highlighted (scripted below).
 const activeStyle = `color: #0F2433; font-weight: 600; border-left: 2px solid ${brand}`;
@@ -97,6 +99,19 @@ const share = {
       </div>}
 
       <div class="post-body" set:html={body} />
+
+      <!-- Call to action + matching service page -->
+      {cta && (
+        <aside style="margin: 8px 0 36px; padding: clamp(24px, 3cqi, 32px); background: #0F2433; color: #FFFFFF">
+          <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #B9C9D1">{ctaLabel}</div>
+          <div style="margin: 10px 0 10px; font-family: 'Newsreader', Georgia, serif; font-size: clamp(26px, 2.8cqi, 32px); line-height: 1.2">{cta.title}</div>
+          <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: #DCE6EA">{cta.text}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <a href="/get-free-estimate/" style="display: inline-flex; align-items: center; height: 50px; padding: 0 22px; background: #FFFFFF; color: #0F2433; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">Get a free estimate</a>
+            <a href={cta.url} style="display: inline-flex; align-items: center; height: 50px; padding: 0 20px; border: 1px solid rgba(255,255,255,0.6); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">See our {cta.service} →</a>
+          </div>
+        </aside>
+      )}
 
       <!-- Share -->
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 20px 0; border-top: 1px solid #D6E0E4; border-bottom: 1px solid #D6E0E4; font-size: 14px">

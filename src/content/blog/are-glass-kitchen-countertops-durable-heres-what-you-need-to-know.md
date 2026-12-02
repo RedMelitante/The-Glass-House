@@ -1,6 +1,6 @@
 ---
 title: "Are Glass Kitchen Countertops Durable? Here’s What You Need to Know"
-description: "Glass kitchen countertops are stronger than you think. Learn about their durability, benefits, and maintenance tips in this expert-backed guide from The Glass House."
+description: "Are glass kitchen countertops durable? Learn how tempered glass handles heat, scratches and daily use, plus the pros, cons and simple care tips."
 pubDate: 2025-07-25
 author: "Orny Beltrame"
 categories: ["Glass Countertops"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-spacious-and-cozy-open-plan-kitchen-2025-02-10-
 originalUrl: "https://www.theghglass.com/are-glass-kitchen-countertops-durable-heres-what-you-need-to-know/"
 slug: "are-glass-kitchen-countertops-durable-heres-what-you-need-to-know"
 readingTime: 4
+cta:
+  service: "glass countertop service"
+  url: "/glass-services/glass-countertops/"
+  title: "Considering a glass countertop?"
+  text: "See samples at our Hyannis shop, then we measure, fabricate and install your top. Estimates are free."
 ---
 
 ### Latest Post

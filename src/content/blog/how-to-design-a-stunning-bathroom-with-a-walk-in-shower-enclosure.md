@@ -1,6 +1,6 @@
 ---
 title: "How to Design a Stunning Bathroom with a Walk-In Shower Enclosure"
-description: "Discover how walk-in shower enclosures open up space, enhance light, and add a sleek, spa-like feel to any bathroom. Explore custom design ideas and expert tips from The Glass House."
+description: "Design ideas for a bathroom with a walk-in shower enclosure: layouts, glass types, hardware and tile tips from Cape Cod's custom glass installers."
 pubDate: 2025-07-03
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-luxurious-modern-bathroom-with-shower-and-large
 originalUrl: "https://www.theghglass.com/how-to-design-a-stunning-bathroom-with-a-walk-in-shower-enclosure/"
 slug: "how-to-design-a-stunning-bathroom-with-a-walk-in-shower-enclosure"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

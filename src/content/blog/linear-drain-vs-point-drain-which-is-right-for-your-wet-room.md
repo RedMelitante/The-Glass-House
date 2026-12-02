@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.webp"
 originalUrl: "https://www.theghglass.com/linear-drain-vs-point-drain-which-is-right-for-your-wet-room/"
 slug: "linear-drain-vs-point-drain-which-is-right-for-your-wet-room"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Both drain types can work in a wet room. The right choice depends on your slope pattern, tile size, cleaning tolerance, and which fixed glass layout you're planning not on one style being categorically better.

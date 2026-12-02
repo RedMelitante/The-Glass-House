@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-wine-bottles-on-shelves-in-restaurant-2025-04-0
 originalUrl: "https://www.theghglass.com/the-art-of-display-styling-your-modern-glass-wine-cellar-like-a-pro/"
 slug: "the-art-of-display-styling-your-modern-glass-wine-cellar-like-a-pro"
 readingTime: 4
+cta:
+  service: "wine cellar glass service"
+  url: "/glass-services/glass-wine-cellar/"
+  title: "Showing off a collection?"
+  text: "We design and install glass wine cellar walls and doors with your builder. Get a free consultation."
 ---
 
 ### Latest Post

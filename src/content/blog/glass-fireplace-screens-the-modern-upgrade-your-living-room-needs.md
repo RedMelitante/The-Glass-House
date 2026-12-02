@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-fireplace-2024-09-22-11-46-14-utc-scaled.webp"
 originalUrl: "https://www.theghglass.com/glass-fireplace-screens-the-modern-upgrade-your-living-room-needs/"
 slug: "glass-fireplace-screens-the-modern-upgrade-your-living-room-needs"
 readingTime: 5
+cta:
+  service: "fireplace screen service"
+  url: "/glass-services/fireplace-screens/"
+  title: "Upgrading your fireplace?"
+  text: "We measure your opening and install heat-rated glass screens and doors. Get a free quote."
 ---
 
 ### Latest Post

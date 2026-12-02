@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-IMG_3220.webp"
 originalUrl: "https://www.theghglass.com/low-iron-glass-hard-water-stains-maintenance-differences/"
 slug: "low-iron-glass-hard-water-stains-maintenance-differences"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Low-iron glass isn't more prone to hard water spotting than standard clear but it shows spotting more honestly, because there's no green cast to camouflage it. Here's what that actually means for how you clean and maintain your enclosure.

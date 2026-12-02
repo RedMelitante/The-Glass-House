@@ -1,6 +1,6 @@
 ---
 title: "Why Out-of-Plumb Walls Change Your Frameless Shower Glass Fabrication"
-description: "U.S. framing code allows walls up to 1/4″ out of plumb and older Cape Cod homes often exceed that. Here's how an out-of-plumb wall changes frameless shower glass fabrication."
+description: "Out-of-plumb walls are common in older Cape Cod homes. See how we measure and cut frameless shower glass to fit uneven walls with no gaps at all."
 pubDate: 2026-08-05
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.7.webp"
 originalUrl: "https://www.theghglass.com/why-out-of-plumb-walls-change-your-frameless-shower-glass-fabrication/"
 slug: "why-out-of-plumb-walls-change-your-frameless-shower-glass-fabrication"
 readingTime: 6
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Every custom shower glass quote includes a laser measurement visit, and it's fair to wonder what, exactly, that visit is protecting against. The honest answer is usually a wall that isn't quite as straight as it looks and in a frameless installation, "not quite straight" has nowhere to hide.

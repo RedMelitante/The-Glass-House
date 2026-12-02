@@ -65,7 +65,13 @@ export const ROUTES: Record<string, string> = {
   "Area-Cotuit.dc.html": "/glassworks-areas-we-serve/cotuit-glass-installation/",
   "Area-Centerville.dc.html": "/glassworks-areas-we-serve/centerville-glass-installation/",
   "Area-Plymouth.dc.html": "/glassworks-areas-we-serve/plymouth-glass-installation/",
-  "Area-Portsmouth.dc.html": "/glassworks-areas-we-serve/custom-glass-portsmouth-ri/"
+  "Area-Portsmouth.dc.html": "/glassworks-areas-we-serve/custom-glass-portsmouth-ri/",
+  "Service-Repair.dc.html": "/glass-services/glass-window-repair/",
+  "Service-SlidingDoors.dc.html": "/glass-services/sliding-glass-door-repair/",
+  "Service-Foggy.dc.html": "/glass-services/foggy-window-repair/",
+  "Service-ShowerRepair.dc.html": "/glass-services/shower-door-repair/",
+  "Service-StormDoor.dc.html": "/glass-services/storm-door-glass-replacement/",
+  "Service-TableTops.dc.html": "/glass-services/glass-table-tops/"
 };
 
 /** Resolve a design link ("Estimate.dc.html", "Legal.dc.html#terms") or pass a real URL through. */
@@ -91,6 +97,13 @@ export const SERVICE_SLUGS: Record<string, string> = {
   canopies: 'canopies-skylights',
   shelves: 'glass-shelves',
   fireplace: 'fireplace-screens',
+  // Repair & replacement pages (Dec 2026)
+  slidingdoors: 'sliding-glass-door-repair',
+  repair: 'glass-window-repair',
+  foggy: 'foggy-window-repair',
+  showerrepair: 'shower-door-repair',
+  stormdoor: 'storm-door-glass-replacement',
+  tabletops: 'glass-table-tops',
 };
 
 /** Product key (data object `P`) -> URL slug under /custom-glass-products/ (matches the old site). */

@@ -4,7 +4,7 @@ import Footer from '../components/Footer.astro';
 import { link } from '../lib/routes';
 import { serviceData } from '../data/service.js';
 
-const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, introP1, introP2, glance, benefitsH, benefits, optionsH, layoutsH, styles, glassH, glass, hasFin, finH, finishes, finNote, hasPhotos, photosEy, photosH, photosLink, photos, processH, faqH, faqs, steps, related, ctaH } = serviceData(Astro.props);
+const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, heroForm, heroImg, formH, formSub, formAsk, formOpts, formBtn, introH, introP1, introP2, glance, benefitsH, benefits, optionsH, layoutsH, styles, glassH, glass, hasFin, finH, finishes, finNote, hasPhotos, photosEy, photosH, photosLink, photos, processH, faqH, faqs, steps, related, deep, prodLead, prodText, prodAnchor, prodHref, reviewsH, reviews, hasTowns, townsH, townsP, townLinks, ctaH } = serviceData(Astro.props);
 ---
 <div class="dc-root" style="container-type: inline-size; background: #FFFFFF; color: #0F2433; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
@@ -31,16 +31,51 @@ const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, in
             <a href="tel:+15086852770" style="display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 24px; border: 1px solid #0F2433; color: #0F2433; text-decoration: none; font-weight: 600; font-size: 16px; border-radius: 2px">(508) 685-2770</a>
           </div>
         </div>
+        {heroForm ? (<Fragment>
+        <form id="quote" name="repair-quote" method="POST" action="/thank-you/" enctype="multipart/form-data" style="flex: 1 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(24px, 3cqi, 32px); background: #FFFFFF; border: 1px solid #D6E0E4; box-shadow: 0 18px 40px -24px rgba(15,36,51,0.35); display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px">
+          <input type="hidden" name="form-name" value="repair-quote" /><input type="hidden" name="service" value={name} /><p hidden><label>Leave this empty <input name="bot-field" /></label></p>
+          <div style="grid-column: 1 / -1">
+            <div style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.2">{formH}</div>
+            <div style="font-size: 14px; color: #4A5C67; margin-top: 4px">{formSub}</div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="q-name" style="font-size: 14px; font-weight: 600">Full name</label>
+            <input id="q-name" name="name" type="text" required autocomplete="name" style="height: 50px; padding: 0 14px; border: 1px solid #B7C6CD; border-radius: 2px; font: inherit; font-size: 16px" />
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="q-phone" style="font-size: 14px; font-weight: 600">Phone</label>
+            <input id="q-phone" name="phone" type="tel" required autocomplete="tel" style="height: 50px; padding: 0 14px; border: 1px solid #B7C6CD; border-radius: 2px; font: inherit; font-size: 16px" />
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1">
+            <label for="q-what" style="font-size: 14px; font-weight: 600">{formAsk}</label>
+            <select id="q-what" name="need" style="height: 50px; padding: 0 12px; border: 1px solid #B7C6CD; border-radius: 2px; font: inherit; font-size: 16px; background: #FFFFFF">
+              {formOpts.map((o) => (<Fragment><option>{o}</option></Fragment>))}
+            </select>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1">
+            <label for="q-town" style="font-size: 14px; font-weight: 600">Town</label>
+            <input id="q-town" name="town" type="text" autocomplete="address-level2" placeholder="e.g. Falmouth" style="height: 50px; padding: 0 14px; border: 1px solid #B7C6CD; border-radius: 2px; font: inherit; font-size: 16px" />
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1">
+            <label for="q-photo" style="font-size: 14px; font-weight: 600">Photo (optional)</label>
+            <input id="q-photo" name="photos" type="file" accept="image/*" style="font: inherit; font-size: 14px" />
+          </div>
+          <button type="submit" style={`grid-column: 1 / -1; height: 54px; background: ${brand}; color: #FFFFFF; border: 0; border-radius: 2px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer`}>{formBtn}</button>
+          <div style="grid-column: 1 / -1; font-size: 13px; color: #4A5C67">Or call <a href="tel:+15086852770" style="color: #0F2433; font-weight: 600">(508) 685-2770</a> · Mon–Fri 9:00–5:00</div>
+        </form>
+        </Fragment>) : null}
+        {heroImg ? (<Fragment>
         <div style="flex: 1 1 460px; min-width: 0; position: relative">
           <img src={hero} alt={heroAlt} style="display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 45%" fetchpriority="high" decoding="async" />
           <div style="position: absolute; left: 16px; bottom: 16px; padding: 14px 18px; background: rgba(255,255,255,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.7); display: flex; gap: 14px; align-items: center">
             <span style="font-family: 'Newsreader', Georgia, serif; font-size: 34px; line-height: 1">1K+</span>
             <span style="font-size: 13px; color: #4A5C67; line-height: 1.4">projects across<br />Cape Cod &amp; RI</span>
           </div>
-        </div>
+        </div></Fragment>) : null}
       </div>
     </div>
   </section>
+  
 
   <!-- ===== INTRO ===== -->
   <section>
@@ -133,6 +168,50 @@ const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, in
     </div>
   </section>
 
+  <!-- ===== GLASS & EDGE OPTIONS (link to product page) ===== -->
+  <section style="border-top: 1px solid #D6E0E4; background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(28px, 3cqi, 40px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: center; justify-content: space-between">
+      <p style="margin: 0; flex: 1 1 520px; min-width: 0; max-width: 780px; font-size: 17px; color: #26394A"><strong style="font-weight: 600; color: #0F2433">{prodLead}</strong> {prodText}</p>
+      <a href={link(prodHref)} style="display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 22px; border: 1px solid #0F2433; color: #0F2433; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">{prodAnchor} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </section>
+
+  <!-- ===== IN-DEPTH SECTIONS (per service) ===== -->
+  {deep.map((x) => (<Fragment>
+  <section style={`background: ${x.bg}; border-top: 1px solid #D6E0E4`}>
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8cqi, 104px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-start">
+      <div style="flex: 1.5 1 520px; min-width: 0; max-width: 780px">
+        <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>{x.ey}</div>
+        <h2 style="margin: 14px 0 24px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6cqi, 48px); line-height: 1.15; letter-spacing: -0.01em">{x.h}</h2>
+        {x.paras.map((p) => (<Fragment>
+          <p style="margin: 0 0 16px; font-size: 17px; color: #26394A">{p}</p>
+        </Fragment>))}
+        {x.hasRows ? (<Fragment>
+          <dl style="margin: 12px 0 8px; border-top: 1px solid #0F2433">
+            {x.rows.map((r) => (<Fragment>
+              <div style="display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #D6E0E4"><dt style="font-weight: 600; color: #0F2433">{r.k}</dt><dd style="margin: 0; color: #4A5C67; flex: 1 1 260px; text-align: right">{r.v}</dd></div>
+            </Fragment>))}
+          </dl>
+        </Fragment>) : null}
+        {x.hasLinks ? (<Fragment>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px">
+            {x.links.map((l) => (<Fragment>
+              <a href={link(l.href)} style={`color: ${brand}; font-weight: 600; font-size: 16px; text-decoration: underline; text-underline-offset: 3px`}>{l.t} →</a>
+            </Fragment>))}
+          </div>
+        </Fragment>) : null}
+      </div>
+      {x.hasImg ? (<Fragment>
+        <div style="flex: 1 1 360px; min-width: 0; display: grid; gap: 16px">
+          {x.imgs.map((i) => (<Fragment>
+            <figure style="margin: 0"><img src={i.src} alt={i.alt} style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 45%; background-color: #DCE7EB" loading="lazy" decoding="async" /><figcaption style="font-size: 13px; color: #4A5C67; margin-top: 8px">{i.alt}</figcaption></figure>
+          </Fragment>))}
+        </div>
+      </Fragment>) : null}
+    </div>
+  </section>
+  </Fragment>))}
+
   <!-- ===== PROJECT PHOTOS ===== -->
   {hasPhotos ? (<Fragment>
   <section style="background: #F4F7F8">
@@ -173,6 +252,31 @@ const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, in
     </div>
   </section>
 
+  <!-- ===== REVIEWS ===== -->
+  <section style="background: #E4EEF0">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 9cqi, 120px) clamp(20px, 4cqi, 48px)">
+      <div style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: flex-end; justify-content: space-between; margin-bottom: clamp(28px, 4cqi, 44px)">
+        <div style="flex: 1 1 480px; min-width: 0">
+          <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Reviews</div>
+          <h2 style="margin: 14px 0 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6cqi, 48px); line-height: 1.15; letter-spacing: -0.01em">{reviewsH}</h2>
+        </div>
+        <a href="https://maps.app.goo.gl/vZfV7rE3CSp9vrpHA" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; padding: 12px 18px; background: #FFFFFF; border: 1px solid #D6E0E4; color: #0F2433; text-decoration: none">
+          <span style="font-family: 'Newsreader', Georgia, serif; font-size: 36px; line-height: 1">5.0</span>
+          <span><span style="display: flex; gap: 2px; color: #9C7430" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"></path></svg></span><span style="font-size: 13px; color: #4A5C67">5 reviews on Google</span></span>
+        </a>
+      </div>
+      <div style="display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px">
+        {reviews.map((r) => (<Fragment>
+          <figure style="flex: 1 0 300px; scroll-snap-align: start; margin: 0; padding: 28px; background: #FFFFFF; border: 1px solid #D6E0E4; display: flex; flex-direction: column; gap: 14px">
+            <span style="color: #9C7430; letter-spacing: 2px; font-size: 16px" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote style="margin: 0; flex: 1; font-family: 'Newsreader', Georgia, serif; font-size: 20px; line-height: 1.45">“{r.quote}”</blockquote>
+            <figcaption style="font-size: 14px"><strong style="font-weight: 600">{r.name}</strong><span style="color: #4A5C67"> · {r.meta}</span></figcaption>
+          </figure>
+        </Fragment>))}
+      </div>
+    </div>
+  </section>
+
   <!-- ===== FAQ ===== -->
   <section style="background: #F4F7F8">
     <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 9cqi, 120px) clamp(20px, 4cqi, 48px); display: flex; flex-wrap: wrap; gap: 32px 80px">
@@ -192,6 +296,22 @@ const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, in
       </div>
     </div>
   </section>
+
+  <!-- ===== TOWN LINKS (windows) ===== -->
+  {hasTowns ? (<Fragment>
+  <section>
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 9cqi, 120px) clamp(20px, 4cqi, 48px) 0">
+      <div style={`font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: ${brand}`}>Service area</div>
+      <h2 style="margin: 14px 0 12px; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6cqi, 48px); line-height: 1.15; letter-spacing: -0.01em">{townsH}</h2>
+      <p style="margin: 0 0 clamp(24px, 3cqi, 36px); font-size: 17px; color: #26394A; max-width: 760px">{townsP}</p>
+      <div style={`display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--townMin), 1fr)); gap: 10px`}>
+        {townLinks.map((tl) => (<Fragment>
+          <a href={link(tl.href)} style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 14px 16px; border: 1px solid #D6E0E4; border-radius: 2px; color: #0F2433; text-decoration: none; font-size: 15px; font-weight: 600">{tl.name}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={brand} stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        </Fragment>))}
+      </div>
+    </div>
+  </section>
+  </Fragment>) : null}
 
   <!-- ===== RELATED SERVICES ===== -->
   <section>
@@ -253,11 +373,13 @@ const { brand, name, icon, eyebrow, h1, lede, bullets, hero, heroAlt, introH, in
   .dc-root {
     --styleMin: 220px;
     --photoMin: 220px;
+    --townMin: 180px;
   }
   @media (max-width: 759.98px) {
     .dc-root {
       --styleMin: 150px;
       --photoMin: 150px;
+      --townMin: 140px;
     }
   }
 </style>

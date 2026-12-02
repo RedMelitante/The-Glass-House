@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-the-bathroom-features-large-marble-shower-and-w
 originalUrl: "https://www.theghglass.com/the-ultimate-guide-to-choosing-the-perfect-glass-shower-enclosure/"
 slug: "the-ultimate-guide-to-choosing-the-perfect-glass-shower-enclosure"
 readingTime: 7
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ## Custom-designed frameless, semi-frameless, and framed glass showers professionally installed to last.

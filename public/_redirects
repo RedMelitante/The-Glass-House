@@ -17,3 +17,17 @@
 /home/                                              /                                                                   301
 /sitemap_index.xml                                  /sitemap-index.xml                                                  301
 /sitemap.xml                                        /sitemap-index.xml                                                  301
+
+# Old URLs Google still shows (Dec 2026 technical SEO audit), with and without the trailing slash
+/custom-mirrors/                 /glass-services/custom-mirrors/                 301
+/custom-mirrors                  /glass-services/custom-mirrors/                 301
+/glass-railings/                 /glass-services/glass-railings/                 301
+/glass-railings                  /glass-services/glass-railings/                 301
+/glass-fireplace-screen/         /glass-services/fireplace-screens/              301
+/glass-fireplace-screen          /glass-services/fireplace-screens/              301
+/glass-storefront/               /glass-services/glass-storefront/               301
+/glass-storefront                /glass-services/glass-storefront/               301
+/glassworks-areas-we-services/rhode-island-mirror-replacement/  /glassworks-areas-we-serve/rhode-island-mirror-replacement/  301
+/glassworks-areas-we-services/rhode-island-mirror-replacement   /glassworks-areas-we-serve/rhode-island-mirror-replacement/  301
+/shower-con-height               /shower-curb-height-ledges-wall-anchoring-what-homeowners-should-know/  301
+/shower-con-height/              /shower-curb-height-ledges-wall-anchoring-what-homeowners-should-know/  301

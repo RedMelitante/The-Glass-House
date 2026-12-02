@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-Glass-Storefront-1.webp"
 originalUrl: "https://www.theghglass.com/glass-storefront-installation-cape-cod/"
 slug: "glass-storefront-installation-cape-cod"
 readingTime: 4
+cta:
+  service: "storefront glass service"
+  url: "/glass-services/glass-storefront/"
+  title: "Updating your storefront?"
+  text: "We install and replace storefront glass and framing for Cape businesses, scheduled around your hours."
 ---
 
 **Key Points**:

@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-08-626434427_122164614644925509_900929534279308303
 originalUrl: "https://www.theghglass.com/why-cape-cod-shower-glass-needs-protective-coating-well-water-hard-water/"
 slug: "why-cape-cod-shower-glass-needs-protective-coating-well-water-hard-water"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 If you've moved to [Cape Cod](/glassworks-areas-we-serve/) from a town on municipal water, your shower glass may start showing spotting and haze faster than you're used to and it's not a fabrication issue or a cleaning habit you're getting wrong. It's almost always the water itself.

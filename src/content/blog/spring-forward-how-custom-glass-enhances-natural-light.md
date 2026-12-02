@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-469258864_17956735721850176_512209573923339741_
 originalUrl: "https://www.theghglass.com/spring-forward-how-custom-glass-enhances-natural-light/"
 slug: "spring-forward-how-custom-glass-enhances-natural-light"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

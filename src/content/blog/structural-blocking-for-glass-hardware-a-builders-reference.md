@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-hinged.webp"
 originalUrl: "https://www.theghglass.com/structural-blocking-for-glass-hardware-a-builders-reference/"
 slug: "structural-blocking-for-glass-hardware-a-builders-reference"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 If you're framing or tiling a bathroom that includes a [frameless glass shower enclosure](/frameless-glass-shower-doors-cape-cod/), one detail determines whether the installation goes smoothly or requires opening a finished wall back up: blocking. This reference is written for the framer, GC, or tile contractor handling rough-in not the homeowner reading it after the fact because by the time glass hardware shows up on site, it's too late to add what should have gone in before drywall.

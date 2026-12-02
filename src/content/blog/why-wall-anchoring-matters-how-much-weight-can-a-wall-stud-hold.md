@@ -1,6 +1,6 @@
 ---
 title: "Why Wall Anchoring Matters: How Much Weight Can a Wall Stud Hold?"
-description: "How much weight can a wall stud hold? A single frameless shower hinge carries 80–100 lbs of tempered glass, here's what proper wall anchoring requires, what happens when it's skipped, and questions to ask any glass contractor before hiring them."
+description: "How much weight can a wall stud hold? See what a frameless shower door hinge carries, how glass should be anchored and what to ask your installer."
 pubDate: 2026-08-19
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-IMG_0366.webp"
 originalUrl: "https://www.theghglass.com/why-wall-anchoring-matters-how-much-weight-can-a-wall-stud-hold/"
 slug: "why-wall-anchoring-matters-how-much-weight-can-a-wall-stud-hold"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Here's a detail most homeowners never think to ask about when hiring a [glass contractor](/): what, exactly, is your [shower door hardware](/shower-door-configurations-compared-the-4-types-of-shower-doors/) actually anchored into? It's a fair question, because the honest answer for a meaningful share of installations including some done by reputable-seeming companies is "mostly drywall, with a bit of luck."

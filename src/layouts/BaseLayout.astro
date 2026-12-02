@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE, localBusinessSchema } from '../lib/site';
+import { pageMeta, robotsFor } from '../lib/seo';
 
 interface Props {
   title: string;
@@ -11,7 +12,12 @@ interface Props {
   schema?: object | object[];
 }
 
-const { title, description, image = SITE.defaultImage, type = 'website', noindex = false, schema = [] } = Astro.props;
+const { image = SITE.defaultImage, type = 'website', noindex = false, schema = [] } = Astro.props;
+// Titles and descriptions from the SEO audit (src/lib/seo.ts) take precedence over what the page passes in.
+const meta = pageMeta[Astro.url.pathname];
+const title = meta?.title ?? Astro.props.title;
+const description = meta?.description ?? Astro.props.description;
+const robots = noindex ? 'noindex, follow' : robotsFor(Astro.url.pathname);
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(image, Astro.site).href;
 const jsonLd = [localBusinessSchema, ...(Array.isArray(schema) ? schema : [schema])];
@@ -24,7 +30,7 @@ const jsonLd = [localBusinessSchema, ...(Array.isArray(schema) ? schema : [schem
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="robots" content={robots} />
     <meta name="theme-color" content="#0F2433" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

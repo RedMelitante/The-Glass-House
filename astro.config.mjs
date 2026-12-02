@@ -9,7 +9,8 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [
     sitemap({
-      filter: (page) => !/\/(thank-you|404)\/?$/.test(page),
+      // Leave out the thank-you and 404 pages and paginated archives (those are noindex, see src/lib/seo.ts).
+      filter: (page) => !/\/(thank-you|404)\/?$/.test(page) && !/\/page\/\d+\/?$/.test(page),
     }),
   ],
   vite: {

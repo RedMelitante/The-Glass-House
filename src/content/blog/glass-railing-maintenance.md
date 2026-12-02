@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-railings-3-scaled.webp"
 originalUrl: "https://www.theghglass.com/glass-railing-maintenance/"
 slug: "glass-railing-maintenance"
 readingTime: 3
+cta:
+  service: "glass railing service"
+  url: "/glass-services/glass-railings/"
+  title: "Ready to open up the view?"
+  text: "We design, measure and install code-compliant glass railings for stairs, decks and pools across the Cape."
 ---
 
 Glass railings are one of those upgrades that make a space feel instantly more open, modern, and elegant. Whether it's a deck, staircase, or balcony, that clean glass look never really goes out of style.

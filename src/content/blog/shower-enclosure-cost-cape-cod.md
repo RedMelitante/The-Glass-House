@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-luxurious-modern-bathroom-with-shower-and-large
 originalUrl: "https://www.theghglass.com/shower-enclosure-cost-cape-cod/"
 slug: "shower-enclosure-cost-cape-cod"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ## **Key Points**:

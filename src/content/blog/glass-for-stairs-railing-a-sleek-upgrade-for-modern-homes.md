@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-part-of-staircase-with-railings-and-large-windo
 originalUrl: "https://www.theghglass.com/glass-for-stairs-railing-a-sleek-upgrade-for-modern-homes/"
 slug: "glass-for-stairs-railing-a-sleek-upgrade-for-modern-homes"
 readingTime: 4
+cta:
+  service: "glass railing service"
+  url: "/glass-services/glass-railings/"
+  title: "Ready to open up the view?"
+  text: "We design, measure and install code-compliant glass railings for stairs, decks and pools across the Cape."
 ---
 
 ### Latest Post

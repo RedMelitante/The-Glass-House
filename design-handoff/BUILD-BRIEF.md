@@ -158,3 +158,16 @@ the CRM webhook) and redirect to `/thank-you/`.
 - Brazilian Grill project is labelled Hyannis — confirm the town.
 - Some project photos are labelled "Cape Cod", "Residential" or "Commercial" — swap in the real town where known.
 - Stainless-frame glass entrance canopy (canopies product hero) — confirm it is The Glass House's own project.
+
+## 11. Technical SEO fixes (Dec 2026) — see TECHNICAL-SEO-FIXES.md
+- Old URLs: `public/_redirects` holds the 301s for URLs Google still shows.
+- The Rhode Island area page must live at `/glassworks-areas-we-serve/rhode-island-mirror-replacement/`.
+- Archives: `/author/…`, `/blog/page/2+` and `/category/…/page/2+` get `noindex, follow` (`src/data/seo.ts`).
+- Hub pages (Services, Products, Areas, Contact) now carry a 300–360 word intro section with links to every child page — build it as shown in the design files.
+- Meta descriptions: 140–155 characters with a town and a call to action (`src/data/seo.ts` for main pages, blog frontmatter for posts).
+
+## 12. Page improvements (Dec 2026) — see TECHNICAL-SEO-FIXES.md §5
+- New service page: Sliding Glass Door Repair & Replacement → `/glass-services/sliding-glass-door-repair/` (service key `slidingdoors`).
+- Old town slugs to keep: Hyannis `/glassworks-areas-we-serve/hyannis/`, Barnstable `.../barnstable-glass-window-replacement/`, Sandwich `.../sandwich-glass-company/`, Wellfleet `.../wellfleet-glass-window-repair/`, Chatham `.../chatham-glass-and-mirror-installation/`, Bourne `.../bourne-door-installation/`, Provincetown `.../provincetown-glass-repair-service/`, Falmouth `.../falmouth-commercial-glass-repairs/`.
+- Page titles and descriptions: `src/data/seo.ts`. Schema: `src/data/schema.ts` (LocalBusiness with alternateName "GH Glass", Service, Product).
+- Blog posts: render the frontmatter `cta` block as the call-to-action box shown in `design/Blog.dc.html`.

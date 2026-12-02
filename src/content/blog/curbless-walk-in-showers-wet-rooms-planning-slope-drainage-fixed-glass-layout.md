@@ -1,6 +1,6 @@
 ---
 title: "Curbless Walk-In Showers & Wet Rooms: Planning Slope, Drainage & Fixed Glass Layout"
-description: "Planning a curbless walk-in shower or wet room? See how fixed glass panel placement, floor slope, and drain engineering work together — and whether the layout fits your bathroom."
+description: "Planning a curbless walk-in shower or wet room? Learn floor slope, drainage and fixed glass panel layout so water stays put and the room stays open."
 pubDate: 2026-07-22
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-slider.webp"
 originalUrl: "https://www.theghglass.com/curbless-walk-in-showers-wet-rooms-planning-slope-drainage-fixed-glass-layout/"
 slug: "curbless-walk-in-showers-wet-rooms-planning-slope-drainage-fixed-glass-layout"
 readingTime: 9
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 A walk-in wet room is the most architecturally ambitious of the four shower configurations we cover in our [Complete Guide to Custom Glass Shower Doors & Enclosures](/custom-glass-shower-doors-enclosures-the-complete-guide/), and the one most often over-simplified in early design conversations. Homeowners tend to picture it as "a shower with no door," as though removing the door is the entire decision.

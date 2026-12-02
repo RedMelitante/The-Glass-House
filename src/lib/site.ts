@@ -30,6 +30,7 @@ export const localBusinessSchema = {
   '@type': 'HomeAndConstructionBusiness',
   '@id': `${SITE.url}/#business`,
   name: SITE.name,
+  alternateName: 'GH Glass',
   url: `${SITE.url}/`,
   logo: `${SITE.url}${SITE.logo}`,
   image: `${SITE.url}${SITE.defaultImage}`,
@@ -70,3 +71,44 @@ export function faqSchema(faqs: Array<[string, string]>) {
     })),
   };
 }
+
+// Towns and regions served, for Service schema.
+const AREA_SERVED = [
+  ...['Hyannis', 'Barnstable', 'Yarmouth', 'Dennis', 'Bourne', 'Sandwich', 'Falmouth', 'Mashpee', 'Brewster', 'Harwich',
+    'Chatham', 'Orleans', 'Eastham', 'Wellfleet', 'Truro', 'Provincetown'].map((name) => ({ '@type': 'City', name: `${name}, MA` })),
+  { '@type': 'State', name: 'Rhode Island' },
+];
+
+/**
+ * Service schema for a service page. No aggregateRating (Google ignores a business's own reviews on its own
+ * pages) and no offers/prices (every job is quoted).
+ */
+export function serviceSchema(s: { name: string; serviceType: string; description: string; path: string; image?: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: s.name,
+    serviceType: s.serviceType,
+    description: s.description,
+    url: `${SITE.url}${s.path}`,
+    ...(s.image ? { image: `${SITE.url}${s.image}` } : {}),
+    provider: { '@id': `${SITE.url}/#business` },
+    areaServed: AREA_SERVED,
+  };
+}
+
+/** Product schema for a custom-product page. No price or offers on purpose (quoted per job). */
+export function productSchema(p: { name: string; description: string; path: string; image: string; category: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: p.name,
+    description: p.description,
+    category: p.category,
+    url: `${SITE.url}${p.path}`,
+    image: `${SITE.url}${p.image}`,
+    brand: { '@type': 'Brand', name: SITE.name },
+    manufacturer: { '@id': `${SITE.url}/#business` },
+  };
+}
+

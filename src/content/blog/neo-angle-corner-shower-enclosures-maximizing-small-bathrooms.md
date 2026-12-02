@@ -1,6 +1,6 @@
 ---
 title: "Neo-Angle & Corner Shower Enclosures: Maximizing Small Bathrooms"
-description: "A neo-angle shower enclosure can reclaim real floor space in a small or oddly shaped bathroom. Here's how the 45° configuration works, how it differs from a standard corner unit, and how to know if it fits your space."
+description: "Neo-angle corner shower enclosures make small bathrooms feel bigger. See layouts, glass options and costs, plus how we custom-fit them on Cape Cod."
 pubDate: 2026-08-17
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-05-479169595_17965026635850176_812347614546622101_
 originalUrl: "https://www.theghglass.com/neo-angle-corner-shower-enclosures-maximizing-small-bathrooms/"
 slug: "neo-angle-corner-shower-enclosures-maximizing-small-bathrooms"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Square footage is the recurring constraint in Cape Cod's older housing stock. Coastal cottages, mid-century ranches, and converted seasonal homes were rarely built with primary bathrooms sized for a modern [walk-in shower](/curbless-walk-in-showers-wet-rooms-planning-slope-drainage-fixed-glass-layout/) many secondary and even primary baths measure under 40 square feet total, with a corner shower footprint that's tight in every dimension. Standard rectangular configurations can feel cramped in that space, and framed sliders often make it feel smaller still.

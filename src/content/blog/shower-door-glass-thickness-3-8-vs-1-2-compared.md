@@ -1,6 +1,6 @@
 ---
 title: "3/8″ vs. 1/2″ Shower Door Glass Thickness: Which Do You Actually Need?"
-description: "3/8″ glass is the standard for most frameless shower doors; 1/2″ is required for pivot doors and larger spans. Here's the structural difference, cost gap, and how to know which thickness you need."
+description: "3/8\" vs 1/2\" shower door glass: how thickness changes cost, weight, feel and hardware, and which one we recommend for frameless shower doors."
 pubDate: 2026-08-03
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-08-661428998_122173994390925509_473979251103299918
 originalUrl: "https://www.theghglass.com/shower-door-glass-thickness-3-8-vs-1-2-compared/"
 slug: "shower-door-glass-thickness-3-8-vs-1-2-compared"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Glass thickness is one of the first specs a fabricator asks about, and one of the least understood by the homeowner answering the question. It's tempting to treat it like a simple upgrade tier thicker costs more, so thicker must be "better" but that's not quite right. Thickness is a structural requirement tied to your specific door configuration, not a quality dial you turn up for a nicer bathroom.

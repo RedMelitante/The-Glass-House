@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-rsw_1280-6.webp"
 originalUrl: "https://www.theghglass.com/how-custom-glass-enhances-holiday-decor-and-winter-warmth/"
 slug: "how-custom-glass-enhances-holiday-decor-and-winter-warmth"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post
