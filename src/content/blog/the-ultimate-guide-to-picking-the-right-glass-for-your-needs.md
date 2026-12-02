@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-469037297_17956732610850176_1545277756186220792
 originalUrl: "https://www.theghglass.com/the-ultimate-guide-to-picking-the-right-glass-for-your-needs/"
 slug: "the-ultimate-guide-to-picking-the-right-glass-for-your-needs"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

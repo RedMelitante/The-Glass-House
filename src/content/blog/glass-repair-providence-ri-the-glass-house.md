@@ -1,6 +1,6 @@
 ---
 title: "Glass Repair in Providence, RI"
-description: "Need glass repair in Providence, RI? Learn when to repair or replace damaged glass and how The Glass House provides fast, reliable, and professional residential and commercial glass repair services."
+description: "Glass repair in Providence, RI: broken windows, doors, mirrors and shower glass replaced by The Glass House team. Fast scheduling and free estimates."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Custom Glass Installation"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-milos11.webp"
 originalUrl: "https://www.theghglass.com/glass-repair-providence-ri-the-glass-house/"
 slug: "glass-repair-providence-ri-the-glass-house"
 readingTime: 7
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 ### **Key Points**

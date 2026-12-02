@@ -1,6 +1,6 @@
 ---
 title: "Glass Repair in Orleans, MA: Fast & Reliable Solutions"
-description: "Need fast glass repair in Orleans, MA? The Glass House provides reliable Orleans glass services for homes and businesses, including quick repairs, replacements, and custom solutions. Get safe, professional service today."
+description: "Need glass repair in Orleans, MA? We fix broken windows, doors, mirrors and shower glass fast, with local service from Hyannis. Call for a free quote."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Custom Glass Installation"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-milos1.webp"
 originalUrl: "https://www.theghglass.com/glass-repair-orleans-ma-orleans-glass-fast-reliable/"
 slug: "glass-repair-orleans-ma-orleans-glass-fast-reliable"
 readingTime: 6
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 ### **Key Points**

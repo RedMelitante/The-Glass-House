@@ -1,6 +1,6 @@
 ---
 title: "Glass Shelves for Cabinets: A Stylish Way to Display and Organize"
-description: "Upgrade your space with sleek glass shelves for cabinets. Discover how to style, organize, and transform your kitchen or bathroom with tips from The Glass House."
+description: "Glass shelves for cabinets add light and style. Compare thickness, edges and tempered options, and order custom-cut cabinet shelves in Hyannis."
 pubDate: 2025-07-25
 author: "Orny Beltrame"
 categories: ["Glass Shelves"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-white-kitchen-cabinet-with-dishes-part-of-the-k
 originalUrl: "https://www.theghglass.com/glass-shelves-for-cabinets-a-stylish-way-to-display-and-organize/"
 slug: "glass-shelves-for-cabinets-a-stylish-way-to-display-and-organize"
 readingTime: 4
+cta:
+  service: "glass shelf service"
+  url: "/glass-services/glass-shelves/"
+  title: "Need shelves cut to fit?"
+  text: "We measure niches, bars and cabinets and install glass shelves with polished edges. Free estimates."
 ---
 
 ### Latest Post

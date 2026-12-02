@@ -1,7 +1,9 @@
+import { withoutHeldBack } from '../lib/heldBack.js';
+
 // Page data and copy, ported from design/Home.dc.html.
 export const homeDefaults = {"mobile":false,"brand":"#1E5873"};
 
-export function homeData(props = {}, state = {}) {
+function homeDataAll(props = {}, state = {}) {
   const self = { props: { ...homeDefaults, ...props }, state, setState() {} };
   return function () {
     const st = this.state || {};
@@ -25,6 +27,7 @@ export function homeData(props = {}, state = {}) {
     let gallery = cat === 'All' ? allGallery : allGallery.filter((g) => g.cat === cat);
     if (m && cat === 'All') gallery = gallery.slice(0, 4);
     return {
+      repMin: (this.props.mobile || (this.state || {}).narrow) ? '150px' : '180px',
       brand: brand,
       m: m,
       d: !m,
@@ -77,4 +80,10 @@ export function homeData(props = {}, state = {}) {
       ]
     };
   }.call(self);
+}
+
+/** Page data with links to not-yet-published pages left out (see src/lib/heldBack.js). */
+export function homeData(props = {}, state = {}) {
+  const data = withoutHeldBack(homeDataAll(props, state));
+  return data;
 }

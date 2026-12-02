@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-luxury-bathroom-design-2025-02-10-09-07-43-utc-
 originalUrl: "https://www.theghglass.com/why-a-corner-shower-enclosure-is-the-smartest-choice-for-modern-bathrooms/"
 slug: "why-a-corner-shower-enclosure-is-the-smartest-choice-for-modern-bathrooms"
 readingTime: 3
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

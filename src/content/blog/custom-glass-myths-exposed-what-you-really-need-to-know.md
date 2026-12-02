@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-469424924_17956736867850176_4480224842010180521
 originalUrl: "https://www.theghglass.com/custom-glass-myths-exposed-what-you-really-need-to-know/"
 slug: "custom-glass-myths-exposed-what-you-really-need-to-know"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

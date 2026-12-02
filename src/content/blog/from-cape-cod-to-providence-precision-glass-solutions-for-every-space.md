@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-milos12.webp"
 originalUrl: "https://www.theghglass.com/from-cape-cod-to-providence-precision-glass-solutions-for-every-space/"
 slug: "from-cape-cod-to-providence-precision-glass-solutions-for-every-space"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 In the world of modern architecture and interior design, glass is the ultimate medium. It has the power to bridge the gap between the indoors and the outdoors, turn a cramped bathroom into a spa-like retreat, and transform a standard business facade into an inviting storefront.

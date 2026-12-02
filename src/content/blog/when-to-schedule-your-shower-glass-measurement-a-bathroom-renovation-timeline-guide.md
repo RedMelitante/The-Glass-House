@@ -1,6 +1,6 @@
 ---
 title: "When to Schedule Your Shower Glass Measurement: A Bathroom Renovation Timeline Guide"
-description: "Measuring too early (before tile) leaves dimensions unknown; too late (after fixtures) creates access problems. Here's exactly where shower glass measurement fits your renovation timeline."
+description: "When should your shower glass be measured? A bathroom remodel timeline showing when to book glass, after tile, so your enclosure fits perfectly."
 pubDate: 2026-08-07
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.1.4.webp"
 originalUrl: "https://www.theghglass.com/when-to-schedule-your-shower-glass-measurement-a-bathroom-renovation-timeline-guide/"
 slug: "when-to-schedule-your-shower-glass-measurement-a-bathroom-renovation-timeline-guide"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 One of the most common scheduling questions we get isn't about glass type or hardware finish it's simply: "when do you actually come measure?" It's a fair question, because the answer isn't "whenever convenient." There's a specific, narrow window in a bathroom renovation timeline where shower glass measurement belongs, and getting it wrong in either direction creates real problems.

@@ -1,6 +1,6 @@
 ---
 title: "Does a Frameless Shower Door Increase Home Value? Bathroom Remodel ROI & What Buyers Prefer"
-description: "The pillar's own data shows 68% buyer preference for frameless over framed showers. Here's the real bathroom remodel ROI where it shows up at showings, appraisals, and resale."
+description: "Does a frameless shower door add home value? See bathroom remodel ROI, what buyers prefer and when frameless glass pays off when you sell your home."
 pubDate: 2026-08-12
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-01-589196216_17996284880850176_2303360013497196740
 originalUrl: "https://www.theghglass.com/does-a-frameless-shower-door-increase-home-value-bathroom-remodel-roi-what-buyers-prefer/"
 slug: "does-a-frameless-shower-door-increase-home-value-bathroom-remodel-roi-what-buyers-prefer"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Our pillar guide opens with a scene most real estate agents will recognize immediately: *"a prospective buyer walks into a master bathroom and encounters a flawlessly installed frameless glass shower enclosure. The room immediately reads as larger, lighter, and more considered."* That's an evocative image, but it raises a fair question for anyone weighing the cost of a frameless upgrade against a framed one: does that reaction actually translate into home value, or is it just a nice moment during a showing?

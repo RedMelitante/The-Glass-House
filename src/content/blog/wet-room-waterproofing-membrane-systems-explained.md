@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-IMG_1340.webp"
 originalUrl: "https://www.theghglass.com/wet-room-waterproofing-membrane-systems-explained/"
 slug: "wet-room-waterproofing-membrane-systems-explained"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 A full-floor wet room only works if the waterproofing beneath the tile is continuous, correctly sequenced, and matched to the drain system. Here's how the three main membrane approaches differ, and where each typically gets used.

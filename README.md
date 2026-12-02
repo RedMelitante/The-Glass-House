@@ -39,7 +39,8 @@ All old WordPress URLs are preserved (slugs taken from the live site's sitemap):
 - Main pages: `/`, `/glass-services/`, `/custom-glass-products/`, `/product-quote/`, `/glassworks-areas-we-serve/`,
   `/project-gallery/`, `/about-us-glass-installation/`, `/contact/`, `/faq/`, `/cost-guide/`, `/get-free-estimate/`,
   `/privacy-policy/`, `/terms-and-conditions/`, `/thank-you/`, `404`
-- 12 services — `src/pages/glass-services/[slug].astro` (`SERVICE_SLUGS`)
+- 12 services — `src/pages/glass-services/[slug].astro` (`SERVICE_SLUGS`). Six more repair & replacement pages
+  (with a quote form in the hero) are built in but held back until `src/lib/heldBack.js` is emptied
 - 10 products — `src/pages/custom-glass-products/[slug].astro` (`PRODUCT_SLUGS`)
 - 19 areas — `src/pages/glassworks-areas-we-serve/[slug].astro` (`AREA_SLUGS`)
 - Blog — `/blog/` (+ `/blog/page/N/`), category archives at `/category/<slug>/`, posts at `/<post-slug>/`
@@ -56,7 +57,7 @@ post, drop a new `.md` file with the same frontmatter (`title`, `description`, `
 
 ## Forms
 
-Estimate, quick estimate (home), service-page estimate, contact, product quote and newsletter forms all
+Estimate, quick estimate (home), service-page estimate, repair quote (repair pages), contact, product quote and newsletter forms all
 `POST` to `/thank-you/` with a hidden `form-name` field and a `bot-field` honeypot. The Worker
 (`worker/index.ts`) drops honeypot hits, forwards each submission to the URL in the `FORM_WEBHOOK_URL`
 secret, and redirects the visitor to `/thank-you/`.
@@ -113,8 +114,9 @@ Worker forwards the original multipart form, uploads included, and `FORM_WEBHOOK
 
 ## SEO
 
-Per-page titles/descriptions, canonical URLs, Open Graph/Twitter tags, `LocalBusiness` JSON-LD on every page
-(`src/lib/site.ts`), `FAQPage` JSON-LD on the FAQ, service and product pages, `BlogPosting` on posts,
+Per-page titles/descriptions (audit overrides in `src/lib/seo.ts`), `noindex, follow` on paginated archives,
+canonical URLs, Open Graph/Twitter tags, `LocalBusiness` JSON-LD on every page
+(`src/lib/site.ts`), `FAQPage` JSON-LD on the FAQ, service and product pages, `Service` / `Product` JSON-LD, `BlogPosting` on posts,
 `sitemap-index.xml` (`@astrojs/sitemap`) and `robots.txt`. Images below the fold are lazy-loaded.
 
 ## Deployment (Cloudflare Workers + static assets)

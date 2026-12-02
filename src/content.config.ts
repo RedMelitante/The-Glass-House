@@ -15,6 +15,15 @@ const blog = defineCollection({
     originalUrl: z.string().optional(),
     slug: z.string(),
     readingTime: z.number().optional(),
+    /** Call-to-action box shown in the post (design/Blog.dc.html): heading, text and the matching service page. */
+    cta: z
+      .object({
+        service: z.string(),
+        url: z.string(),
+        title: z.string(),
+        text: z.string(),
+      })
+      .optional(),
   }),
 });
 

@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-469335794_17956734710850176_6235007565928718103
 originalUrl: "https://www.theghglass.com/5-surprising-ways-glass-can-make-your-home-feel-bigger-and-bright/"
 slug: "5-surprising-ways-glass-can-make-your-home-feel-bigger-and-bright"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

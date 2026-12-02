@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-469183695_17956736501850176_5973863606799907215
 originalUrl: "https://www.theghglass.com/why-choose-custom-glass-installation/"
 slug: "why-choose-custom-glass-installation"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

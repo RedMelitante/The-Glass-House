@@ -1,6 +1,6 @@
 ---
 title: "Shower Door Configurations Compared: The 4 Types of Shower Doors"
-description: "Bypass sliding, hinged & pivot, neo-angle, and fixed screen/wet room — the four types of shower doors, each engineered for a different spatial problem. Here's how to choose the right one."
+description: "Sliding, hinged, pivot, neo-angle or fixed panel? Compare the 4 types of shower doors by space, cost and style to pick the right one for your bathroom."
 pubDate: 2026-08-21
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-06-hero.webp"
 originalUrl: "https://www.theghglass.com/shower-door-configurations-compared-the-4-types-of-shower-doors/"
 slug: "shower-door-configurations-compared-the-4-types-of-shower-doors"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 It's tempting to treat shower door configuration as a matter of taste pick whichever one looks best in the [gallery photos.](/project-gallery/) In practice, it's closer to a spatial engineering decision: how the door moves, where it needs clearance, and how it relates to the surrounding walls and floor determines whether a configuration will actually work in your specific bathroom, independent of which one you find most attractive.

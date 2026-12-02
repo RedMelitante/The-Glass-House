@@ -1,6 +1,6 @@
 ---
 title: "Frameless Glass Shower Doors in Cape Cod"
-description: "Upgrade your bathroom with frameless glass shower doors in Cape Cod. Discover modern designs, customization options, installation process, and long-term value with The Glass House—your expert in stylish, durable shower solutions."
+description: "Frameless glass shower doors made and installed on Cape Cod. Thick tempered glass, custom sizing and premium hardware. Book a free in-home estimate."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.1.3.webp"
 originalUrl: "https://www.theghglass.com/frameless-glass-shower-doors-cape-cod/"
 slug: "frameless-glass-shower-doors-cape-cod"
 readingTime: 7
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ## **Key Points**

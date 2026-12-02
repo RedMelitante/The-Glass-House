@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-468958378_17956735613850176_1933007127970056132
 originalUrl: "https://www.theghglass.com/holiday-ready-transforming-homes-with-custom-glass-installation/"
 slug: "holiday-ready-transforming-homes-with-custom-glass-installation"
 readingTime: 3
+cta:
+  service: "glass services"
+  url: "/glass-services/"
+  title: "Planning a glass project?"
+  text: "From showers and mirrors to windows and railings, we measure on site and send a written quote, free."
 ---
 
 ### Latest Post

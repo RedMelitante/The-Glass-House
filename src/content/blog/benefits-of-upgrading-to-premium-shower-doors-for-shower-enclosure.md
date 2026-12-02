@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-a-bathroom-with-marble-tile-and-double-vanity-t
 originalUrl: "https://www.theghglass.com/benefits-of-upgrading-to-premium-shower-doors-for-shower-enclosure/"
 slug: "benefits-of-upgrading-to-premium-shower-doors-for-shower-enclosure"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

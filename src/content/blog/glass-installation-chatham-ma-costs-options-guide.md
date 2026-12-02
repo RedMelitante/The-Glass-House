@@ -1,6 +1,6 @@
 ---
-title: "Glass Installation in Chatham, MA: Costs, Options & What to Expect"
-description: "Learn everything about glass installation in Chatham, MA including costs, design options, and expert tips. Discover why homeowners trust The Glass House for custom glass solutions."
+title: "Glass Installation Cost in Chatham, MA: 2026 Price Guide"
+description: "Glass installation costs in Chatham, MA: shower doors, mirrors, windows and railings, with price ranges and options. Get a free local estimate."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Custom Glass Installation"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-03-IMG_8400-1.webp"
 originalUrl: "https://www.theghglass.com/glass-installation-chatham-ma-costs-options-guide/"
 slug: "glass-installation-chatham-ma-costs-options-guide"
 readingTime: 6
+cta:
+  service: "glass services in Chatham"
+  url: "/glassworks-areas-we-serve/chatham-glass-and-mirror-installation/"
+  title: "Planning a project in Chatham?"
+  text: "We measure on site in Chatham and send a written quote, free. See what we do in your town."
 ---
 
 ### **Key Points**

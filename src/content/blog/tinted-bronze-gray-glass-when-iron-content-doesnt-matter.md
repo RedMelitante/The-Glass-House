@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-Bypass-shower-enclosure-Dennis-MA.webp"
 originalUrl: "https://www.theghglass.com/tinted-bronze-gray-glass-when-iron-content-doesnt-matter/"
 slug: "tinted-bronze-gray-glass-when-iron-content-doesnt-matter"
 readingTime: 4
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 Everything we've covered about [low-iron vs. standard clear glass](/low-iron-glass-vs-clear-a-visual-technical-comparison/) assumes you want the glass to be invisible. Once you introduce color or texture, that entire conversation becomes irrelevant and often, unnecessary money.

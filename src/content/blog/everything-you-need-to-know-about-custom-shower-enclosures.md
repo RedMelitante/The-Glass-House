@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-rsw_1280-10.webp"
 originalUrl: "https://www.theghglass.com/everything-you-need-to-know-about-custom-shower-enclosures/"
 slug: "everything-you-need-to-know-about-custom-shower-enclosures"
 readingTime: 3
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

@@ -1,6 +1,6 @@
 ---
 title: "Shower Curb Height, Ledges & Wall Anchoring: What Homeowners Should Know"
-description: "What's the difference between a shower curb and a ledge, and why does slope direction matter? Here's what homeowners should know about shower curb height, wall anchoring, and what to ask before tile goes down."
+description: "Shower curb height, ledges and wall anchoring explained: what to plan before installing frameless glass so your shower door seals and lasts."
 pubDate: 2026-08-24
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.3.webp"
 originalUrl: "https://www.theghglass.com/shower-curb-height-ledges-wall-anchoring-what-homeowners-should-know/"
 slug: "shower-curb-height-ledges-wall-anchoring-what-homeowners-should-know"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Most bathroom renovation conversations focus on what you'll see every day [tile, glass, hardware finish.](/shower-door-configurations-compared-the-4-types-of-shower-doors/) Two structural conditions rarely come up at all, precisely because they disappear from view the moment tile goes down: the shower curb or ledge, and what's anchoring the glass hardware behind the wall. Both are easy to get wrong, both are expensive to fix after the fact, and both are worth understanding in plain terms before your project reaches the point of no return.

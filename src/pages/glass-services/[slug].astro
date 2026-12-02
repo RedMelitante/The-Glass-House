@@ -3,7 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Service from '../../views/Service.astro';
 import { serviceData } from '../../data/service.js';
 import { SERVICE_SLUGS } from '../../lib/routes';
-import { faqSchema } from '../../lib/site';
+import { faqSchema, serviceSchema } from '../../lib/site';
+import { pageMeta } from '../../lib/seo';
 
 export function getStaticPaths() {
   return Object.entries(SERVICE_SLUGS).map(([service, slug]) => ({ params: { slug }, props: { service } }));
@@ -11,12 +12,18 @@ export function getStaticPaths() {
 
 const { service } = Astro.props;
 const s = serviceData({ service });
+const path = `/glass-services/${SERVICE_SLUGS[service]}/`;
+const description = pageMeta[path]?.description ?? s.lede;
+const schema = [
+  serviceSchema({ name: s.name, serviceType: s.name, description, path, image: s.hero }),
+  faqSchema(s.faqs.map((q: { q: string; a: string }) => [q.q, q.a])),
+];
 ---
 <BaseLayout
   title={`${s.name} on Cape Cod | The Glass House`}
-  description={s.lede}
+  description={description}
   image={s.hero}
-  schema={faqSchema(s.faqs.map((q: { q: string; a: string }) => [q.q, q.a]))}
+  schema={schema}
 >
   <Service service={service} />
 </BaseLayout>

@@ -1,6 +1,6 @@
 ---
 title: "Framed or Frameless? How to Choose the Right Glass Windows for Your Home"
-description: "Trying to decide between framed and frameless glass windows? Discover the pros and cons of each style with expert tips from The Glass House. Find the perfect fit for your home today."
+description: "Framed or frameless glass windows? Compare looks, energy efficiency, cost and upkeep to choose the right windows for your home. Free Cape Cod estimates."
 pubDate: 2025-07-30
 author: "Orny Beltrame"
 categories: ["Glass Windows"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-interior-of-empty-room-with-windows-2025-02-10-
 originalUrl: "https://www.theghglass.com/framed-or-frameless-how-to-choose-the-right-glass-windows-for-your-home/"
 slug: "framed-or-frameless-how-to-choose-the-right-glass-windows-for-your-home"
 readingTime: 4
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 ### Latest Post

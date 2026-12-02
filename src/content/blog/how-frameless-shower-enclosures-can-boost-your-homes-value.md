@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-modern-bathroom-with-glass-shower-and-vanity-20
 originalUrl: "https://www.theghglass.com/how-frameless-shower-enclosures-can-boost-your-homes-value/"
 slug: "how-frameless-shower-enclosures-can-boost-your-homes-value"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

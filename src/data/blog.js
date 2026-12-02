@@ -27,6 +27,10 @@ export function blogData(props = {}, state = {}) {
         ...t,
         style: t.id === activeId ? 'color: #0F2433; font-weight: 600; border-left: 2px solid ' + brand : 'color: #4A5C67; border-left: 2px solid transparent'
       })),
+      // Per post these come from frontmatter (cta.service, cta.url, cta.title, cta.text); see src/data/blogCta.ts
+      ctaEy: 'Planning a shower?', ctaTitle: 'Talk to us before the tile goes in',
+      ctaText: 'We measure on site, help you choose glass and hardware and send a written quote, free.',
+      svcLabel: 'See our shower enclosure service', svcHref: 'Service.dc.html',
       related: [
         { title: 'Linear Drain vs. Point Drain: Which Is Right for Your Wet Room', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/sliding-bypass.webp' },
         { title: 'What Does a Wet Room Add to a Remodel Budget?', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/tub-enclosure.webp' },

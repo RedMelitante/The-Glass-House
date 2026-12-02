@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-the-bathroom-features-large-marble-shower-and-w
 originalUrl: "https://www.theghglass.com/custom-glass-shower-doors-enclosures-the-complete-guide/"
 slug: "custom-glass-shower-doors-enclosures-the-complete-guide"
 readingTime: 16
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 There is a moment well-documented by luxury real estate professionals and interior designers alike when a prospective buyer walks into a master bathroom and encounters a flawlessly installed frameless glass shower enclosure. The room immediately reads as larger, lighter, and more considered. The glass dissolves the visual boundary between the shower and the surrounding tile work, flooding the space with the impression of open volume. In coastal New England homes, where light is prized and square footage is often a premium, this effect is not decorative. It is architectural.

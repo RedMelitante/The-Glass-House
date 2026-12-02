@@ -1,6 +1,6 @@
 ---
 title: "Low Iron Glass vs. Clear: A Visual & Technical Comparison"
-description: "Low iron glass vs. clear: see the real difference — 91%+ light transmission vs. ~82%, the edge test, and where the green tint shows up most in a shower enclosure."
+description: "Low-iron vs clear glass: see the color difference, clarity, cost and best uses side by side to decide which glass suits your shower or display."
 pubDate: 2026-07-24
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.1.5.webp"
 originalUrl: "https://www.theghglass.com/low-iron-glass-vs-clear-a-visual-technical-comparison/"
 slug: "low-iron-glass-vs-clear-a-visual-technical-comparison"
 readingTime: 6
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 If you've priced out a [custom shower enclosure](/glass-services/shower-enclosures/), you've probably been asked to decide on a line item you don't yet have the vocabulary for: the "low-iron upgrade." Is it worth the added cost? What does "low-iron" actually mean, and is the difference something you'll notice every day once the glass is installed or is it a spec sheet detail only a fabricator would care about?

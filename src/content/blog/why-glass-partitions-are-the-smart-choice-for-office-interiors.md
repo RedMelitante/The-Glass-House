@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-office-interior-table-with-chairs-in-board-room
 originalUrl: "https://www.theghglass.com/why-glass-partitions-are-the-smart-choice-for-office-interiors/"
 slug: "why-glass-partitions-are-the-smart-choice-for-office-interiors"
 readingTime: 3
+cta:
+  service: "glass partition service"
+  url: "/glass-services/glass-wall-partitions/"
+  title: "Planning an office fit-out?"
+  text: "We measure and install glass walls and doors for offices, gyms and homes. Ask for a free on-site quote."
 ---
 
 ### Latest Post

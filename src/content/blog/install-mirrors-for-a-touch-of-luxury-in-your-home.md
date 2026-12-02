@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-creative-composition-of-living-room-interior-wi
 originalUrl: "https://www.theghglass.com/install-mirrors-for-a-touch-of-luxury-in-your-home/"
 slug: "install-mirrors-for-a-touch-of-luxury-in-your-home"
 readingTime: 4
+cta:
+  service: "custom mirror service"
+  url: "/glass-services/custom-mirrors/"
+  title: "Thinking about a custom mirror?"
+  text: "Tell us the wall and the look you want. We measure, cut and install mirrors to fit, and the estimate is free."
 ---
 
 ### Latest Post

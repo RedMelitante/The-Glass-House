@@ -1,6 +1,6 @@
 ---
 title: "EnduroShield Shower Glass Coating: What It Does, How Long It Lasts"
-description: "How does EnduroShield shower glass coating work, how long does the 10-year rating actually hold up, and is the upgrade worth the added cost? Here's the breakdown."
+description: "What does EnduroShield shower glass coating do and how long does it last? See how it fights hard-water spots and makes glass easier to clean."
 pubDate: 2026-07-27
 author: "Orny Beltrame"
 categories: ["Shower Enclosure"]
@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.1.1.webp"
 originalUrl: "https://www.theghglass.com/enduroshield-shower-glass-coating-what-it-does-how-long-it-lasts/"
 slug: "enduroshield-shower-glass-coating-what-it-does-how-long-it-lasts"
 readingTime: 6
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Every homeowner asks some version of the same question once they see the line item on a shower glass quote: what exactly is "EnduroShield," and do you actually need it, or is it an upsell you can skip? It's a fair question and one worth answering with the mechanism and the data, not just a sales pitch.

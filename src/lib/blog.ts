@@ -35,10 +35,15 @@ const designImages = new Map<string, string>([
   ...blogIndexData().allPosts.map((p: { title: string; img: string }) => [p.title, p.img] as [string, string]),
 ]);
 
+// Posts retitled after the design was made: their design card photo is listed under the old title.
+const PREVIOUS_TITLES: Record<string, string> = {
+  'glass-installation-chatham-ma-costs-options-guide': 'Glass Installation in Chatham, MA: Costs, Options & What to Expect',
+};
+
 export const FALLBACK_IMAGE = FEATURED_IMAGE;
 
 export function postImage(post: Post): string {
-  return designImages.get(post.data.title) ?? post.data.heroImage ?? FALLBACK_IMAGE;
+  return designImages.get(post.data.title) ?? designImages.get(PREVIOUS_TITLES[post.id]) ?? post.data.heroImage ?? FALLBACK_IMAGE;
 }
 
 export const primaryCategory = (post: Post) =>

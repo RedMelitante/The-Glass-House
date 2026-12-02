@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-custom-shower-enclosure-East-Sandwich-MA.webp"
 originalUrl: "https://www.theghglass.com/does-low-iron-glass-cost-more-a-real-price-breakdown/"
 slug: "does-low-iron-glass-cost-more-a-real-price-breakdown"
 readingTime: 5
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 Yes, low-iron glass costs more than standard clear typically $10 to $20 more per square foot, installed. Here's exactly where that premium comes from, how it scales with your panel sizes and configuration, and the specific situations where it isn't worth paying.

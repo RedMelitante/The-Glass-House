@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-06-beautiful-bathroom-in-new-home-with-renovation-
 originalUrl: "https://www.theghglass.com/how-glass-shower-enclosures-with-half-walls-can-transform-your-bathroom/"
 slug: "how-glass-shower-enclosures-with-half-walls-can-transform-your-bathroom"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 ### Latest Post

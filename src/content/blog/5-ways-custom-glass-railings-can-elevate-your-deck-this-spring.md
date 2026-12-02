@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-rsw_1280-15.webp"
 originalUrl: "https://www.theghglass.com/5-ways-custom-glass-railings-can-elevate-your-deck-this-spring/"
 slug: "5-ways-custom-glass-railings-can-elevate-your-deck-this-spring"
 readingTime: 3
+cta:
+  service: "glass railing service"
+  url: "/glass-services/glass-railings/"
+  title: "Ready to open up the view?"
+  text: "We design, measure and install code-compliant glass railings for stairs, decks and pools across the Cape."
 ---
 
 ### Latest Post

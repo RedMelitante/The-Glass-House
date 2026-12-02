@@ -9,6 +9,11 @@ heroImage: "/images/blog/2026-07-custom-shower-enclosure-Centerville-MA.webp"
 originalUrl: "https://www.theghglass.com/structural-blocking-for-curbless-walk-in-showers-wet-rooms-glass-hardware/"
 slug: "structural-blocking-for-curbless-walk-in-showers-wet-rooms-glass-hardware"
 readingTime: 4
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 [Frameless glass hardware](/structural-blocking-for-glass-hardware-a-builders-reference/) is only as strong as what it's anchored into. This reference gives builders and contractors what they need to place blocking correctly, before drywall closes in the opportunity to fix it.

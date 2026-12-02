@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-05-milos3.webp"
 originalUrl: "https://www.theghglass.com/glass-repair-cape-cod-why-windows-crack-weather/"
 slug: "glass-repair-cape-cod-why-windows-crack-weather"
 readingTime: 6
+cta:
+  service: "window replacement service"
+  url: "/glass-services/glass-windows/"
+  title: "Foggy, cracked or drafty windows?"
+  text: "We replace window glass and install new windows across Cape Cod. Book a free measure and written quote."
 ---
 
 ### **Key Points**

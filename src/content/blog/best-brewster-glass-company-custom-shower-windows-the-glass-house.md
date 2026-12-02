@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-08-1.1.webp"
 originalUrl: "https://www.theghglass.com/best-brewster-glass-company-custom-shower-windows-the-glass-house/"
 slug: "best-brewster-glass-company-custom-shower-windows-the-glass-house"
 readingTime: 6
+cta:
+  service: "shower enclosure service"
+  url: "/glass-services/shower-enclosures/"
+  title: "Planning a new shower?"
+  text: "We measure on site, help you choose glass and hardware and send a written quote, free."
 ---
 
 **Key P0oints**

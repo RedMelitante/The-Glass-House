@@ -115,6 +115,17 @@ body{margin:0}
       <p style="margin: 0">This decision is worth making before glass is selected, not after configuration drives floor structure, drain type, and hardware, all of which are far more costly to change once construction begins. We walk through this framework with every client during the initial consultation, before any glass conversation starts.</p>
       </blockquote>
 
+      <!-- Call to action + matching service page -->
+      <aside style="margin: 8px 0 36px; padding: clamp(24px, 3cqi, 32px); background: #0F2433; color: #FFFFFF">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #B9C9D1">{{ctaEy}}</div>
+        <div style="margin: 10px 0 10px; font-family: 'Newsreader', Georgia, serif; font-size: clamp(26px, 2.8cqi, 32px); line-height: 1.2">{{ctaTitle}}</div>
+        <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: #DCE6EA">{{ctaText}}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px">
+          <a href="Estimate.dc.html" style="display: inline-flex; align-items: center; height: 50px; padding: 0 22px; background: #FFFFFF; color: #0F2433; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">Get a free estimate</a>
+          <a href="{{svcHref}}" style="display: inline-flex; align-items: center; height: 50px; padding: 0 20px; border: 1px solid rgba(255,255,255,0.6); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">{{svcLabel}} →</a>
+        </div>
+      </aside>
+
       <!-- Share -->
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 20px 0; border-top: 1px solid #D6E0E4; border-bottom: 1px solid #D6E0E4; font-size: 14px">
         <span style="font-weight: 600; color: #0F2433; margin-right: 6px">Share</span>
@@ -178,7 +189,7 @@ body{margin:0}
   </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":6200}}'>
+<script type="text/x-dc" data-dc-script data-props='{"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":6520}}'>
 class Component extends DCLogic {
   renderVals() {
     const st = this.state || {};
@@ -215,10 +226,14 @@ class Component extends DCLogic {
         ...t,
         style: t.id === activeId ? 'color: #0F2433; font-weight: 600; border-left: 2px solid ' + brand : 'color: #4A5C67; border-left: 2px solid transparent'
       })),
+      // Per post these come from frontmatter (cta.service, cta.url, cta.title, cta.text); see src/data/blogCta.ts
+      ctaEy: 'Planning a shower?', ctaTitle: 'Talk to us before the tile goes in',
+      ctaText: 'We measure on site, help you choose glass and hardware and send a written quote, free.',
+      svcLabel: 'See our shower enclosure service', svcHref: 'Service.dc.html',
       related: [
-        { title: 'Linear Drain vs. Point Drain: Which Is Right for Your Wet Room', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/what-does-a-wet-room-add-to-a-remodel-budget.webp' },
-        { title: 'What Does a Wet Room Add to a Remodel Budget?', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/wet-room-waterproofing-membrane-systems-explained.webp' },
-        { title: 'Wet Room Waterproofing: Membrane Systems Explained', cat: 'Shower Enclosure', read: '5 min read', tone: '#DCE7EB', img: '/images/shower-enclosure.webp' }
+        { title: 'Linear Drain vs. Point Drain: Which Is Right for Your Wet Room', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/sliding-bypass.webp' },
+        { title: 'What Does a Wet Room Add to a Remodel Budget?', cat: 'Shower Enclosure', read: '4 min read', tone: '#DCE7EB', img: '/images/tub-enclosure.webp' },
+        { title: 'Wet Room Waterproofing: Membrane Systems Explained', cat: 'Shower Enclosure', read: '5 min read', tone: '#DCE7EB', img: '/images/marble-shower-lit-niche.webp' }
       ]
     };
   }

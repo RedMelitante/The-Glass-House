@@ -9,6 +9,11 @@ heroImage: "/images/blog/2025-07-a-dining-room-with-a-table-and-chairs-and-glass
 originalUrl: "https://www.theghglass.com/why-a-glass-canopy-is-the-perfect-blend-of-style-and-function-for-modern-homes/"
 slug: "why-a-glass-canopy-is-the-perfect-blend-of-style-and-function-for-modern-homes"
 readingTime: 4
+cta:
+  service: "canopy & skylight service"
+  url: "/glass-services/canopies-skylights/"
+  title: "Want daylight overhead?"
+  text: "We install glass canopies, skylights and sunroom roofs in laminated safety glass. Book a free site visit."
 ---
 
 ### Keypoints:
