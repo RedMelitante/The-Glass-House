@@ -171,6 +171,18 @@ body{margin:0}
           <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Table tops & cut glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Glass tops and mirrors cut to size in Hyannis.</span></span>
         </a>
       </div>
+      <div style="margin-top: clamp(36px, 4cqi, 56px); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: {{brand}}">Made to measure</div>
+      <h3 style="margin: 12px 0 clamp(18px, 2cqi, 26px); font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: clamp(26px, 2.6cqi, 34px); line-height: 1.2">Half-wall showers and glass cut to size</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax({{repMin}}, 1fr)); gap: clamp(12px, 2cqi, 20px)">
+        <a href="Service-HalfWall.dc.html" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/90-shower-over-a-marble-knee-wall.webp" alt="Half-wall shower glass" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB">
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Half-wall shower glass</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Glass panels and doors on tiled knee walls.</span></span>
+        </a>
+        <a href="Service-CustomCut.dc.html" style="display: flex; flex-direction: column; border: 1px solid #D6E0E4; border-radius: 2px; background: #FFFFFF; color: #0F2433; text-decoration: none">
+          <img src="/images/wall-to-wall-vanity-mirror.webp" alt="Custom-cut glass and mirrors" style="display: block; width: 100%; height: 150px; object-fit: cover; background-color: #DCE7EB">
+          <span style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 600">Custom-cut glass & mirrors</span><span style="font-size: 14px; color: #4A5C67; line-height: 1.5">Mirrors, shelves and glass cut to size in Hyannis.</span></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -401,7 +413,7 @@ body{margin:0}
   </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":9900}}'>
+<script type="text/x-dc" data-dc-script data-props='{"mobile":{"editor":"boolean","default":false},"brand":{"editor":"color","default":"#1E5873","options":["#1E5873","#2B6E8F","#123B5C","#2F6B69"]},"$preview":{"width":1440,"height":10340}}'>
 class Component extends DCLogic {
   renderVals() {
     const st = this.state || {};

@@ -171,3 +171,6 @@ the CRM webhook) and redirect to `/thank-you/`.
 - Old town slugs to keep: Hyannis `/glassworks-areas-we-serve/hyannis/`, Barnstable `.../barnstable-glass-window-replacement/`, Sandwich `.../sandwich-glass-company/`, Wellfleet `.../wellfleet-glass-window-repair/`, Chatham `.../chatham-glass-and-mirror-installation/`, Bourne `.../bourne-door-installation/`, Provincetown `.../provincetown-glass-repair-service/`, Falmouth `.../falmouth-commercial-glass-repairs/`.
 - Page titles and descriptions: `src/data/seo.ts`. Schema: `src/data/schema.ts` (LocalBusiness with alternateName "GH Glass", Service, Product).
 - Blog posts: render the frontmatter `cta` block as the call-to-action box shown in `design/Blog.dc.html`.
+## 13. Fourth round (Dec 2026) — see TECHNICAL-SEO-FIXES.md §7
+- New service pages: Half-Wall Shower Glass → `/glass-services/half-wall-shower-glass/` (key `halfwall`); Custom-Cut Glass & Mirrors → `/glass-services/custom-cut-glass/` (key `customcut`).
+- Retitled pages keep their existing URLs. Mashpee's town page uses the Area template with `town="mashpee"`.

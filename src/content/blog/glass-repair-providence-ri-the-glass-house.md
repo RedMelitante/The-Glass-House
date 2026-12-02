@@ -1,6 +1,6 @@
 ---
-title: "Glass Repair in Providence, RI"
-description: "Glass repair in Providence, RI: broken windows, doors, mirrors and shower glass replaced by The Glass House team. Fast scheduling and free estimates."
+title: "Glass Installation in Providence, RI"
+description: "Custom glass in Providence, RI: shower enclosures, mirrors and glass shelves, made and installed by The Glass House team. Request a free estimate."
 pubDate: 2026-04-22
 author: "Orny Beltrame"
 categories: ["Custom Glass Installation"]

@@ -4,13 +4,20 @@
 // link lists and repair blocks. To publish them, empty these lists.
 
 /** Service keys (see SERVICE_SLUGS in routes.ts) whose pages are held back. */
-export const HELD_BACK_SERVICES = ['repair', 'slidingdoors', 'foggy', 'showerrepair', 'stormdoor', 'tabletops'];
+export const HELD_BACK_SERVICES = ['repair', 'slidingdoors', 'foggy', 'showerrepair', 'stormdoor', 'tabletops', 'halfwall', 'customcut'];
 
 /** Blog posts (slugs) that are held back. Their Markdown is kept in design-handoff/held-back/. */
 export const HELD_BACK_POSTS = ['window-glass-replacement-cost-cape-cod'];
 
-/** True while the six repair & replacement pages are held back: hides the "Repair & replacement" blocks. */
-export const REPAIR_PAGES_LIVE = HELD_BACK_SERVICES.length === 0;
+const REPAIR_KEYS = ['repair', 'slidingdoors', 'foggy', 'showerrepair', 'stormdoor', 'tabletops'];
+const MADE_TO_MEASURE_KEYS = ['halfwall', 'customcut'];
+const isLive = (keys) => keys.every((k) => !HELD_BACK_SERVICES.includes(k));
+
+/** False while the six repair & replacement pages are held back: hides the "Repair & replacement" blocks. */
+export const REPAIR_PAGES_LIVE = isLive(REPAIR_KEYS);
+
+/** False while the half-wall and custom-cut pages are held back: hides the "Made to measure" blocks. */
+export const MADE_TO_MEASURE_LIVE = isLive(MADE_TO_MEASURE_KEYS);
 
 // Every way the code refers to a held-back page: its design file name and its URL.
 const SERVICE_FILES = {
@@ -20,6 +27,8 @@ const SERVICE_FILES = {
   showerrepair: ['Service-ShowerRepair.dc.html', '/glass-services/shower-door-repair/'],
   stormdoor: ['Service-StormDoor.dc.html', '/glass-services/storm-door-glass-replacement/'],
   tabletops: ['Service-TableTops.dc.html', '/glass-services/glass-table-tops/'],
+  halfwall: ['Service-HalfWall.dc.html', '/glass-services/half-wall-shower-glass/'],
+  customcut: ['Service-CustomCut.dc.html', '/glass-services/custom-cut-glass/'],
 };
 const HELD_BACK_REFS = new Set([
   ...HELD_BACK_SERVICES.flatMap((k) => SERVICE_FILES[k] || []),

@@ -73,7 +73,9 @@ export const ROUTES: Record<string, string> = {
   "Service-Foggy.dc.html": "/glass-services/foggy-window-repair/",
   "Service-ShowerRepair.dc.html": "/glass-services/shower-door-repair/",
   "Service-StormDoor.dc.html": "/glass-services/storm-door-glass-replacement/",
-  "Service-TableTops.dc.html": "/glass-services/glass-table-tops/"
+  "Service-TableTops.dc.html": "/glass-services/glass-table-tops/",
+  "Service-HalfWall.dc.html": "/glass-services/half-wall-shower-glass/",
+  "Service-CustomCut.dc.html": "/glass-services/custom-cut-glass/"
 };
 
 /** Resolve a design link ("Estimate.dc.html", "Legal.dc.html#terms") or pass a real URL through. */
@@ -106,6 +108,9 @@ export const ALL_SERVICE_SLUGS: Record<string, string> = {
   showerrepair: 'shower-door-repair',
   stormdoor: 'storm-door-glass-replacement',
   tabletops: 'glass-table-tops',
+  // Made-to-measure pages (Dec 2026, fourth round)
+  halfwall: 'half-wall-shower-glass',
+  customcut: 'custom-cut-glass',
 };
 
 /** Published service pages: everything except the held-back ones (src/lib/heldBack.js). */

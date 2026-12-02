@@ -15,7 +15,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     "description": "Shower enclosures, mirrors, railings, windows, storefronts and wine cellars, designed and installed by our own Hyannis team. Free estimates on Cape Cod."
   },
   "/glass-services/glass-windows/": {
-    "title": "Window Replacement & Installation on Cape Cod",
+    "title": "Custom Glass Window Installation on Cape Cod",
     "description": "Window replacement and installation on Cape Cod: new insulated Low-E glass, fogged and broken panes and full windows from our Hyannis team. Free estimates."
   },
   "/glass-services/shower-enclosures/": {
@@ -50,6 +50,30 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     "title": "Storm Door Glass Replacement on Cape Cod | Glass House",
     "description": "Storm door glass replacement on Cape Cod: tempered panels cut to fit, plus entry door and sidelight glass. Drop off in Hyannis or we come out. Get a quote."
   },
+  "/glass-services/half-wall-shower-glass/": {
+    "title": "Half-Wall Shower Glass on Cape Cod | The Glass House",
+    "description": "Half-wall shower glass on Cape Cod: glass panels and doors cut to fit knee walls, ledges and sloped ceilings by our Hyannis team. Get a free estimate."
+  },
+  "/glass-services/custom-cut-glass/": {
+    "title": "Custom Cut Glass & Mirrors Cut to Size | Cape Cod",
+    "description": "Custom cut glass and mirrors cut to size at our Hyannis shop: mirrors, glass shelves, table tops and cabinet glass with polished edges. Get a quote."
+  },
+  "/glassworks-areas-we-serve/falmouth-commercial-glass-repairs/": {
+    "title": "Commercial Glass and Storefronts in Falmouth, MA",
+    "description": "Commercial glass and storefronts in Falmouth, MA, plus shower doors, mirrors and canopies for homes, from our Hyannis team. Request a free estimate."
+  },
+  "/glassworks-areas-we-serve/mashpee-glass-replacement/": {
+    "title": "Mashpee Glass Installation | The Glass House",
+    "description": "Glass installation in Mashpee, MA: shower enclosures, mirrors, railings and windows for homes and shops near Mashpee Commons. Get a free estimate."
+  },
+  "/glass-repair-providence-ri-the-glass-house/": {
+    "title": "Custom glass and shower doors in Providence, RI",
+    "description": "Custom glass in Providence, RI: shower enclosures, mirrors and glass shelves, made and installed by The Glass House team. Request a free estimate."
+  },
+  "/glass-repair-orleans-ma-orleans-glass-fast-reliable/": {
+    "title": "Glass Installation in Orleans, MA | The Glass House",
+    "description": "Custom glass in Orleans, MA: shower doors, mirrors, railings and glass shelves, made and installed by our Hyannis team. Request a free estimate."
+  },
   "/glass-services/glass-table-tops/": {
     "title": "Glass Table Tops & Custom-Cut Glass | Cape Cod",
     "description": "Glass table top replacement and custom cut glass on Cape Cod: tops, mirrors and tempered glass cut to size at our Hyannis shop. Walk in or request a quote."
@@ -67,7 +91,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     "description": "Hyannis glass company at 270 Communication Way: shower enclosures, mirrors, windows, railings and storefront glass. See local projects. Free estimates."
   },
   "/glassworks-areas-we-serve/barnstable-glass-window-replacement/": {
-    "title": "Window Replacement & Installation in Barnstable, MA",
+    "title": "Custom Glass Window Installation in Barnstable, MA",
     "description": "Window replacement and installation in Barnstable, MA: new insulated glass, fogged panes and full windows for all seven villages. Get a free estimate."
   },
   "/glassworks-areas-we-serve/sandwich-glass-company/": {
@@ -75,7 +99,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     "description": "Window replacement in Sandwich, MA: new glass for historic and newer homes, fogged and broken panes and full windows. Book a free measure from Hyannis."
   },
   "/glassworks-areas-we-serve/wellfleet-glass-window-repair/": {
-    "title": "Window Replacement in Wellfleet, MA | The Glass House",
+    "title": "Wellfleet Glass Window Installation | The Glass House",
     "description": "Window replacement in Wellfleet, MA: new insulated Low-E glass and full windows for cottages and homes, planned around your stay. Get a free estimate."
   },
   "/glassworks-areas-we-serve/chatham-glass-and-mirror-installation/": {

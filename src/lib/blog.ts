@@ -38,6 +38,7 @@ const designImages = new Map<string, string>([
 // Posts retitled after the design was made: their design card photo is listed under the old title.
 const PREVIOUS_TITLES: Record<string, string> = {
   'glass-installation-chatham-ma-costs-options-guide': 'Glass Installation in Chatham, MA: Costs, Options & What to Expect',
+  'glass-repair-providence-ri-the-glass-house': 'Glass Repair in Providence, RI',
 };
 
 export const FALLBACK_IMAGE = FEATURED_IMAGE;

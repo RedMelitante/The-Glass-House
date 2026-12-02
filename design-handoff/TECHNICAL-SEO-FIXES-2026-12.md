@@ -84,3 +84,49 @@ All built on the Service template with a **quote form in the hero** (above the f
 - **Quote form:** `#quote` in the hero. Wire it to the same form handler as the estimate form; it has name, phone, a "what needs fixing" choice, town and an optional photo upload.
 - **No prices.** The Glass House doesn't publish prices. The new pages, the service FAQs, the shower page and the cost post explain what affects the price and point to a free measure and written quote instead. Don't add price ranges or `offers` with prices in schema.
 - **Photos to replace when available:** the storm door page uses general door and entrance photos (there were no storm door photos in the library). The other pages use real project photos.
+
+## 7. Retitles and two new pages (Dec 2026, fourth round)
+**URLs stay the same.** None of the slugs below change, so no new redirects are needed.
+
+### Page titles and H1s
+Titles and descriptions are in `src/data/seo.ts`. H1s are in the design files and blog frontmatter.
+
+| Page | Title tag | H1 |
+|---|---|---|
+| `/glass-services/glass-windows/` | Custom Glass Window Installation on Cape Cod | unchanged |
+| `/glassworks-areas-we-serve/barnstable-glass-window-replacement/` | Custom Glass Window Installation in Barnstable, MA | Glass window installation in Barnstable, MA |
+| `/glassworks-areas-we-serve/wellfleet-glass-window-repair/` | Wellfleet Glass Window Installation \| The Glass House | Glass window installation in Wellfleet, MA |
+| `/glassworks-areas-we-serve/falmouth-commercial-glass-repairs/` | Commercial Glass and Storefronts in Falmouth, MA | Commercial glass & storefronts in Falmouth, MA |
+| `/glassworks-areas-we-serve/mashpee-glass-replacement/` | Mashpee Glass Installation \| The Glass House | Glass installation in Mashpee, MA |
+| `/glass-repair-providence-ri-the-glass-house/` (blog post) | Custom glass and shower doors in Providence, RI | Glass Installation in Providence, RI (frontmatter `title`) |
+| `/glass-repair-orleans-ma-orleans-glass-fast-reliable/` (blog post) | Glass Installation in Orleans, MA \| The Glass House | Glass Repair in Orleans, MA: Fast & Reliable Solutions (unchanged) |
+
+- **Blog posts:** the H1 comes from the frontmatter `title`; the `<title>` tag comes from `pageMeta` in `seo.ts`. `SeoHead` already prefers `pageMeta[path]` when an entry exists, so the two can differ.
+- **New meta descriptions:**
+  - Orleans: "Custom glass in Orleans, MA: shower doors, mirrors, railings and glass shelves, made and installed by our Hyannis team. Request a free estimate."
+  - Providence: "Custom glass in Providence, RI: shower enclosures, mirrors and glass shelves, made and installed by The Glass House team. Request a free estimate."
+  - Both are in `seo.ts` and in the posts' frontmatter.
+- Falmouth and Mashpee also get new descriptions in `seo.ts`, matching their new titles.
+
+### New pages
+| Page | Route | Design file | Service key | Title (<60) |
+|---|---|---|---|---|
+| Half-Wall Shower Glass | `/glass-services/half-wall-shower-glass/` | `Service-HalfWall.dc.html` | `halfwall` | Half-Wall Shower Glass on Cape Cod \| The Glass House |
+| Custom-Cut Glass & Mirrors (Hyannis shop) | `/glass-services/custom-cut-glass/` | `Service-CustomCut.dc.html` | `customcut` | Custom Cut Glass & Mirrors Cut to Size \| Cape Cod |
+
+- **Template:** both use the Service template like the §6 pages. Each has:
+  - a quote form in the hero (`#quote`);
+  - 4 process steps;
+  - layout and glass options;
+  - real project photos;
+  - a "how we price" section with no prices;
+  - reviews and a 6-question FAQ.
+- **Length:** about 1,200 words each.
+- **Schema:** `serviceSchema(...)` and `faqPageSchema(S[key].faqs)` on each page.
+- **Internal links:**
+  - A "Made to measure" block with both pages sits under the "Repair & replacement" block. It appears on the homepage, the services hub and the Hyannis, Barnstable, Falmouth, Yarmouth and Sandwich town pages.
+  - Both pages are in the footer and on the site map.
+  - The blog post "How glass shower enclosures with half walls can transform your bathroom" now sends its CTA to the half-wall page, and the half-wall page links back to it.
+- **Keywords:**
+  - Half-wall: half wall glass shower, half wall glass shower panel, partial glass shower wall, shower enclosure with half wall.
+  - Custom-cut: custom cut glass, mirror cut to size, glass cut to size near me, custom glass cutting near me, custom size mirror.
