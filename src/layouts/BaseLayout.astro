@@ -28,14 +28,13 @@ const jsonLd = [localBusinessSchema, ...(Array.isArray(schema) ? schema : [schem
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Google Analytics (GA4). is:inline keeps Astro from bundling these scripts. -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-88K2GCK44H"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-88K2GCK44H');
-    </script>
+    <!-- Google Tag Manager (GTM-PCFDBQXV). It loads the GA4 Google tag (G-88K2GCK44H) and the event tags,
+         so don't add gtag.js here as well (visits would be counted twice). is:inline keeps Astro from bundling it. -->
+    <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PCFDBQXV');</script>
 
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -68,6 +67,8 @@ const jsonLd = [localBusinessSchema, ...(Array.isArray(schema) ? schema : [schem
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd.length === 1 ? jsonLd[0] : jsonLd)} />
   </head>
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PCFDBQXV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="#main" class="sr-only skip-link">Skip to content</a>
     <slot />
     <script>

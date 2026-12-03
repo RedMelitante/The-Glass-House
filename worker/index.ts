@@ -49,6 +49,11 @@ async function handleForm(request: Request, env: Env, ctx: ExecutionContext, url
   if (data.get('bot-field')) return thankYou;
 
   const form = String(data.get('form-name') ?? 'unknown');
+  // The thank-you URL names the form (/thank-you/?form=estimate) so Google Tag Manager can tell
+  // estimate requests from newsletter sign-ups. Bots (above) get the plain URL and aren't counted.
+  const thankYouForForm = /^[a-z-]{1,40}$/.test(form)
+    ? Response.redirect(`${new URL(FORM_PATH, url).href}?form=${form}`, 303)
+    : thankYou;
   data.delete('bot-field');
   data.set('submitted_at', new Date().toISOString());
   data.set('page', request.headers.get('referer') ?? '');
@@ -57,7 +62,7 @@ async function handleForm(request: Request, env: Env, ctx: ExecutionContext, url
     console.error(`Form "${form}" received but FORM_WEBHOOK_URL is not set; submission not delivered.`, Object.fromEntries(
       [...data.entries()].filter(([, v]) => typeof v === 'string'),
     ));
-    return thankYou;
+    return thankYouForForm;
   }
 
   const toAppsScript = new URL(env.FORM_WEBHOOK_URL).hostname === 'script.google.com';
@@ -90,7 +95,7 @@ async function handleForm(request: Request, env: Env, ctx: ExecutionContext, url
       })
       .catch((err) => console.error(`Form "${form}" webhook failed`, err)),
   );
-  return thankYou;
+  return thankYouForForm;
 }
 
 /**
