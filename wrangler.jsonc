@@ -16,5 +16,6 @@
     "run_worker_first": ["/thank-you", "/thank-you/"]
   }
   // Secrets (not in this file): FORM_WEBHOOK_URL and FORM_WEBHOOK_SECRET deliver form submissions.
-  // See README.md → Forms.
+  // JOBFLOW_LEADS_URL, JOBFLOW_FORM_KEY and JOBFLOW_ALLOW_ONLY (and later JOBFLOW_SEND_ALL) also send
+  // enquiries to the JobFlow CRM. See README.md → Forms.
 }

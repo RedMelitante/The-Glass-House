@@ -112,6 +112,26 @@ Notes:
 If `FORM_WEBHOOK_URL` points anywhere other than Google Apps Script (Formspree, Make, Zapier, a CRM), the
 Worker forwards the original multipart form, uploads included, and `FORM_WEBHOOK_SECRET` isn't used.
 
+### Enquiries into JobFlow (the CRM)
+
+Enquiry forms (everything except the newsletter) can also create a lead in JobFlow. This is on top of
+the email above: the email keeps working whether or not JobFlow is set up, and a JobFlow problem never
+stops it. Uploaded photos stay on the email; the JobFlow lead notes how many were attached.
+
+Add these as secrets on this Worker (Cloudflare → Worker → Settings → Variables and Secrets):
+
+| Secret | Value |
+| --- | --- |
+| `JOBFLOW_LEADS_URL` | JobFlow's form address, ending in `/api/public/leads` |
+| `JOBFLOW_FORM_KEY` | The key made in JobFlow → Settings → Website form (starts `jf_`) |
+| `JOBFLOW_ALLOW_ONLY` | Emails and/or phone numbers, comma-separated, whose submissions go to JobFlow |
+| `JOBFLOW_SEND_ALL` | `true` to send every enquiry. Leave unset while JobFlow is being tested |
+
+While `JOBFLOW_SEND_ALL` isn't `true`, only submissions whose email or phone is in `JOBFLOW_ALLOW_ONLY` reach
+JobFlow, so real customers' details never land in JobFlow's test business. When The Glass House moves to
+JobFlow for real, point `JOBFLOW_LEADS_URL` and `JOBFLOW_FORM_KEY` at the real business and set
+`JOBFLOW_SEND_ALL` to `true`.
+
 ## SEO
 
 Per-page titles/descriptions (audit overrides in `src/lib/seo.ts`), `noindex, follow` on paginated archives,
