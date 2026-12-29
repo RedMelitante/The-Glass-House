@@ -28,7 +28,7 @@ export function faqData(props = {}, state = {}) {
         ['What if my glass gets damaged or breaks?', 'We offer repair and replacement services. We’ll assess the damage and recommend the best solution.']
       ],
       'Contact & scheduling': [
-        ['How do I schedule an appointment for a consultation or installation?', 'Call us at (508) 685-2770, email ornyb@theghglass.com or use the contact form on our website, and we’ll promptly arrange a convenient time.'],
+        ['How do I schedule an appointment for a consultation or installation?', 'Call us at (508) 778-8700, email ornyb@theghglass.com or use the contact form on our website, and we’ll promptly arrange a convenient time.'],
         ['What areas do you serve?', 'We serve Cape Cod and the surrounding areas of Massachusetts. If you’re not sure whether we cover your location, just contact us.'],
         ['Can you provide references or examples of your previous work?', 'Yes. Our portfolio and customer testimonials are available on request, and you can browse recent work in our Project Gallery.']
       ]

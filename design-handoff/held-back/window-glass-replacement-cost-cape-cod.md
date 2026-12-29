@@ -81,4 +81,4 @@ Sliding patio doors are the other big one. When a slider fogs, cracks or lets in
 
 ## **Get a price for your windows**
 
-Every Cape house is different, so the only way to get an exact number is a measure. It's free, and there's no obligation. Start with our [glass and window repair](/glass-services/glass-window-repair/) page, call **(508) 685-2770**, or stop by the shop at 270 Communication Way, Hyannis, Monday to Friday 9:00–5:00.
+Every Cape house is different, so the only way to get an exact number is a measure. It's free, and there's no obligation. Start with our [glass and window repair](/glass-services/glass-window-repair/) page, call **(508) 778-8700**, or stop by the shop at 270 Communication Way, Hyannis, Monday to Friday 9:00–5:00.
