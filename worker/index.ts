@@ -119,7 +119,10 @@ async function handleForm(request: Request, env: Env, ctx: ExecutionContext, url
 
 /** Send an enquiry to JobFlow as a new lead, if JobFlow is set up and this submission is allowed. */
 async function sendToJobFlow(data: FormData, form: string, env: Env): Promise<void> {
-  if (!env.JOBFLOW_LEADS_URL || !env.JOBFLOW_FORM_KEY) return;
+  if (!env.JOBFLOW_LEADS_URL || !env.JOBFLOW_FORM_KEY) {
+    console.log(`Form "${form}": not sent to JobFlow (JOBFLOW_LEADS_URL or JOBFLOW_FORM_KEY is not set).`);
+    return;
+  }
   const text = (k: string) => {
     const v = data.getAll(k).filter((x): x is string => typeof x === 'string' && x.trim() !== '');
     return v.map((x) => x.trim()).join(', ');
@@ -132,7 +135,12 @@ async function sendToJobFlow(data: FormData, form: string, env: Env): Promise<vo
     const match = allowed.some((a) =>
       a.includes('@') ? a === email : phoneDigits !== '' && a.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '') === phoneDigits,
     );
-    if (!match) return; // Testing: only the owner's own submissions go to JobFlow.
+    if (!match) {
+      // Testing: only the owner's own submissions go to JobFlow. Never log the email or phone.
+      const why = allowed.length ? 'its email and phone are not on JOBFLOW_ALLOW_ONLY' : 'JOBFLOW_ALLOW_ONLY is empty';
+      console.log(`Form "${form}": not sent to JobFlow while testing (${why}; JOBFLOW_SEND_ALL is not "true").`);
+      return;
+    }
   }
 
   // Core fields go in their own JobFlow fields; everything else the form asked becomes lines of the message.
