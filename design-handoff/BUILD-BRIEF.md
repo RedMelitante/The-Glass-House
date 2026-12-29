@@ -14,7 +14,7 @@ Live design (for visual reference): https://claude.ai/artifact/AGRwLFjtugLy1tbjN
 | Business name | The Glass House |
 | Address | 270 Communication Way, Hyannis, MA 02601 |
 | Google Maps link | https://maps.app.goo.gl/vZfV7rE3CSp9vrpHA |
-| Phone | (508) 685-2770 |
+| Phone | (508) 778-8700 |
 | Email | ornyb@theghglass.com |
 | Hours | Mon–Fri 9:00–5:00 · Sat–Sun closed |
 | Google rating | 5.0 on Google · 5 reviews |
@@ -154,7 +154,7 @@ the CRM webhook) and redirect to `/thank-you/`.
 - Lighthouse 90+ on mobile; all images lazy-loaded below the fold.
 
 ## 10. Open items to confirm with the client before launch
-- Phone number: the site uses (508) 685-2770, but one client graphic shows 508-778-8700 — confirm which is right.
+- Phone number: the office number is (508) 778-8700 (confirmed 29 Dec 2026; the site previously showed (508) 685-2770).
 - Brazilian Grill project is labelled Hyannis — confirm the town.
 - Some project photos are labelled "Cape Cod", "Residential" or "Commercial" — swap in the real town where known.
 - Stainless-frame glass entrance canopy (canopies product hero) — confirm it is The Glass House's own project.

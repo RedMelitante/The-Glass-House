@@ -2,8 +2,8 @@
 export const SITE = {
   name: 'The Glass House',
   url: 'https://www.theghglass.com',
-  phone: '(508) 685-2770',
-  phoneHref: 'tel:+15086852770',
+  phone: '(508) 778-8700',
+  phoneHref: 'tel:+15087788700',
   email: 'ornyb@theghglass.com',
   address: {
     street: '270 Communication Way',
@@ -34,7 +34,7 @@ export const localBusinessSchema = {
   url: `${SITE.url}/`,
   logo: `${SITE.url}${SITE.logo}`,
   image: `${SITE.url}${SITE.defaultImage}`,
-  telephone: '+1-508-685-2770',
+  telephone: '+1-508-778-8700',
   email: SITE.email,
   priceRange: '$$',
   address: {

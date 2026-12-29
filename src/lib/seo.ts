@@ -84,7 +84,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   },
   "/contact/": {
     "title": "Contact The Glass House | Glass Company in Hyannis, MA",
-    "description": "Visit The Glass House at 270 Communication Way, Hyannis, or call (508) 685-2770. Free estimates for glass and mirror work across Cape Cod. Get in touch."
+    "description": "Visit The Glass House at 270 Communication Way, Hyannis, or call (508) 778-8700. Free estimates for glass and mirror work across Cape Cod. Get in touch."
   },
   "/glassworks-areas-we-serve/hyannis/": {
     "title": "Glass Company in Hyannis, MA | The Glass House",
